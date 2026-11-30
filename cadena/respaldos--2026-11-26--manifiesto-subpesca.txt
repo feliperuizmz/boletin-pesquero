@@ -1,0 +1,18 @@
+﻿MANIFIESTO DE OBSERVACION - Subpesca (textos integros)
+Fecha de corrida (Chile): 2026-11-26 17:00:49
+Fuente: https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 9C7FAB38693C1AF4A970D5B868368FDE001EC3077ACAF78CE4CC1A640AB1ADB1
+Actos observados por primera vez: 1
+
+----------------------------------------
+Tipo/Numero        : Otro 
+Publicado en web   : 26-11-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-11-26 17:00:51
+Materia            : RESOL. EXENTA Nº E-2026-645 Aprueba séptimo informe de seguimiento. (Publicado en Página Web 26-11-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131646_documento.pdf?ts=1795696095
+SHA-256 PDF        : F8E7097933241955F4734A8528B1DA57FD61F399A4308C3E90EF319564DA7670
+Archivo web        : https://web.archive.org/web/20261126200052/https://www.subpesca.cl/portal/615/articles-131646_documento.pdf?ts=1795696095
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 57CF989CCD056FC87AFBA05E7F672367FF942B48EC1B0A49CF98AB5549492F03

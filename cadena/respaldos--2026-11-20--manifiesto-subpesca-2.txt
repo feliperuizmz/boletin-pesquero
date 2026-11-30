@@ -1,0 +1,34 @@
+﻿MANIFIESTO DE OBSERVACION - Subpesca (textos integros)
+Fecha de corrida (Chile): 2026-11-20 17:00:34
+Fuente: https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 456DA1594112B2A7326200C783AFCA2C1B402D9B7B2160BCA384BCD4E8651397
+Actos observados por primera vez: 3
+
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2685-2026
+Publicado en web   : 20-11-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-11-20 17:00:34
+Materia            : Res. Ex. N° 2685-2026 Autoriza a Juan Antonio Martínez Fierro y Armadores Artesanales de la Región del Biobío Para Capturar Cuota de Jurel Transferida de Acuerdo con la Regulación de la Organización Regional de Pesca del Pacífico Sur (OROP-PS). (Publicado en Página Web 20-11-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131571_documento.pdf?ts=1795176585
+SHA-256 PDF        : 37E4B8CC2FF6E5902E0DC9ADE9C1CE5825D90DFAE67B12E18719E549091597E0
+Archivo web        : https://web.archive.org/web/20261120200037/https://www.subpesca.cl/portal/615/articles-131571_documento.pdf?ts=1795176585
+----------------------------------------
+Tipo/Numero        : Otro 
+Publicado en web   : 20-11-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-11-20 17:00:43
+Materia            : RESOL. EXENTA Nº E-2026-625 Modifica resolución que indica, aprueba décimo tercer informe de seguimiento. (Publicado en Página Web 20-11-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131578_documento.pdf?ts=1795185946
+SHA-256 PDF        : 18307858D909497092D40264A74403CA83AC56C1559AF3EBBC4A9D87A76BD1E3
+Archivo web        : https://web.archive.org/web/20261120200044/https://www.subpesca.cl/portal/615/articles-131578_documento.pdf?ts=1795185946
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2755-2026
+Publicado en web   : 20-11-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-11-20 17:00:52
+Materia            : Res. Ex. N° 2755-2026 Autoriza a Alimentos Marinos Alimar S.A.- Alimar para Capturar Cuota de jurel Transferida de Acuerdo a la Regulación de la OROP-PS. (Publicado en Página Web 20-11-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131582_documento.pdf?ts=1795187828
+SHA-256 PDF        : 1F9E960BAEDB1937DE9CC88C907669C70EEABA5F9D4031D03DBB1D489F179D97
+Archivo web        : https://web.archive.org/web/20261120200052/https://www.subpesca.cl/portal/615/articles-131582_documento.pdf?ts=1795187828
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 6D941B688435CBC267AF8EACAF9A7A0A283479463EDF66E7AFA5C04DD42F1A1A

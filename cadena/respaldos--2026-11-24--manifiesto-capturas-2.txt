@@ -1,0 +1,22 @@
+﻿MANIFIESTO DE OBSERVACION - Boletin juridico pesquero
+Fecha de corrida (Chile): 2026-11-24 17:03:30
+Fuente: capturas de las paginas que declaran o sostienen las fechas de publicacion (Subpesca, Sernapesca)
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 828D3087E30BD9CBFBFA347ACE94AF2999EAA4645C2E072E9BC54497D12ACE50
+Piezas capturadas: 1
+
+----------------------------------------
+Tipo             : lista-subpesca
+URL              : https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Capturado (Chile): 2026-11-24 17:03:30
+Fecha servidor   : Tue, 24 Nov 2026 20:03:30 GMT
+Last-Modified    : 
+SHA-256 contenido: 59CE4861CE6430D7FB15815165EC102FC2030B4CB54EEC805FB7669ACFE09DF1  respaldos/2026-11-24/capturas/170330/subpesca.cl-portal-normativa-decretos-y-resoluciones-a-texto-integro.html
+SHA-256 cabeceras: F75705A5F0538C9042F99C22456DFDBE726F8A91C753A1274A0E9D3D0BAE943B  respaldos/2026-11-24/capturas/170330/subpesca.cl-portal-normativa-decretos-y-resoluciones-a-texto-integro-cabeceras.txt
+SHA-256 pdf      : 51E84CCB2E66B7D6634CDDE3D24CC5705CB2F56C9F9016E408E57078C146AB29  respaldos/2026-11-24/capturas/170330/subpesca.cl-portal-normativa-decretos-y-resoluciones-a-texto-integro.pdf
+SHA-256 png      : 2BC4C9C028BEF1938016C23E8AA245C425FF36B373390084A9ED05B8E766C84F  respaldos/2026-11-24/capturas/170330/subpesca.cl-portal-normativa-decretos-y-resoluciones-a-texto-integro.png
+SHA-256 pdfTodasLasPestanas: 023B113F5204021DF46E75BDAD77C59928E73BD0A3BA1486BDEF793D8FF9D56F  respaldos/2026-11-24/capturas/170330/subpesca.cl-portal-normativa-decretos-y-resoluciones-a-texto-integro-todas-las-pestanas-derivada.pdf
+Archivo web      : https://web.archive.org/web/20261124111629/https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): ED78B44FAA20EC3AE6A656AB199748C0C27949CA69A8F273CE3C43BD2DB3E329

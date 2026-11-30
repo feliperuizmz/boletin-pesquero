@@ -1,0 +1,26 @@
+﻿MANIFIESTO DE OBSERVACION - Subpesca (textos integros)
+Fecha de corrida (Chile): 2026-11-23 17:00:36
+Fuente: https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 930AD16F23867A4345837FB71B487AAD7426D85617F57E7FC5F78A2ED98BC520
+Actos observados por primera vez: 2
+
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2758-2026
+Publicado en web   : 23-11-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-11-23 17:00:37
+Materia            : Res. Ex. N° 2758-2026 Rectifica Res. Ex. N° 2514-2026 Autoriza a Orizon S.A. y armadores artesanales de la Región del Biobío para Capturar Cuota de jurel Transferida de Acuerdo a la Regulación de la OROP-PS. (Publicado en Página Web 23-11-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131596_documento.pdf?ts=1795436065
+SHA-256 PDF        : 58D663BFAFAE4BFC055765AFDEAE37B2D8F0CB0EE2D885AE1692F7C1152DF8E6
+Archivo web        : https://web.archive.org/web/20261123200038/https://www.subpesca.cl/portal/615/articles-131596_documento.pdf?ts=1795436065
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2761-2026
+Publicado en web   : 23-11-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-11-23 17:00:47
+Materia            : Res. Ex. Nº 2761-2026 Modifica Res. Ex. N° 2019-2025 de esta Subsecretaría. (Publicado en Página Web 23-11-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131599_documento.pdf?ts=1795436416
+SHA-256 PDF        : 29875BBCF15FC22465335707CF25B88C1EBED299240FABE7B59D180BDD9F530B
+Archivo web        : https://web.archive.org/web/20261123200151/https://www.subpesca.cl/portal/615/articles-131599_documento.pdf?ts=1795436416
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): BB2B974319459DC633FA3FE942B82E3C40FCAB9926AE09CFCB3FC2E44FD36949

@@ -1,0 +1,34 @@
+﻿MANIFIESTO DE OBSERVACION - Subpesca (textos integros)
+Fecha de corrida (Chile): 2026-11-24 17:00:36
+Fuente: https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 9EA103D02D2ED242BD1C30400BF6426A21F55FCF40BB0DA1496EF9B2CE949F83
+Actos observados por primera vez: 3
+
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2778-2026
+Publicado en web   : 24-11-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-11-24 17:00:37
+Materia            : Res. Ex. N° 2778-2026 Autoriza a Sociedad Pesquera Landes S.A. y Armadores Artesanales de la Región del Biobío para Capturar Cuota de jurel Transferida de Acuerdo a la Regulación de la OROP-PS. (Publicado en Página Web 24-11-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131619_documento.pdf?ts=1795520454
+SHA-256 PDF        : 375AA4CBB16989E8D84DB67BD5A3820BE66DFC59CA09E7F9F8BFECEB724DA461
+Archivo web        : https://web.archive.org/web/20261124200039/https://www.subpesca.cl/portal/615/articles-131619_documento.pdf?ts=1795520454
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2639-2026
+Publicado en web   : 24-11-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-11-24 17:00:47
+Materia            : Res. Ex. N° 2639-2026 Autoriza a Pesca Chile S.A. para Operar Nave en Área que Señala. (Publicado en Página Web 24-11-2026) (F.D.O. 24-11-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131620_documento.pdf?ts=1795523752
+SHA-256 PDF        : 90515DB315C6164225F71AE7327FE2D97F9324057807F8BDF8BCC2A1E38B52EC
+Archivo web        : https://web.archive.org/web/20261124200049/https://www.subpesca.cl/portal/615/articles-131620_documento.pdf?ts=1795523752
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2788-2026
+Publicado en web   : 24-11-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-11-24 17:00:56
+Materia            : Res. Ex. N° 2788-2026 Rechaza recurso de reposición y deja sin efecto resoluciones que indica. (Publicado en Página Web 24-11-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131632_documento.pdf?ts=1795545145
+SHA-256 PDF        : EB526C9853243A350EB5D7A58F178CD1FF1ABB78D34873B3B31B19F70D3D4535
+Archivo web        : https://web.archive.org/web/20261124200057/https://www.subpesca.cl/portal/615/articles-131632_documento.pdf?ts=1795545145
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 828D3087E30BD9CBFBFA347ACE94AF2999EAA4645C2E072E9BC54497D12ACE50

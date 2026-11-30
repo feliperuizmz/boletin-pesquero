@@ -1,0 +1,51 @@
+﻿MANIFIESTO DE OBSERVACION - Boletin juridico pesquero
+Fecha de corrida (Chile): 2026-11-20 08:30:05
+Fuente: sitemaps publicos de sernapesca.cl
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 3420A04054745ADD6505CE97936EC5F056B470B449080520935A71D632A35C48
+Actos observados por primera vez: 3
+Reediciones respaldadas (lastmod cambiado): 1
+
+----------------------------------------
+Tipo/Numero      : Res. Ex. 
+Fecha del acto   : 
+Materia          : res ex n dnc 00031 2026 05 11 2026 modifica la resolucion exenta n 1286 de 13 de mayo de 2025 que establece condiciones de acceso a la reserva marina islas choros y damas en el senti
+URL              : https://www.sernapesca.cl/normativas/res-ex-n-dnc-00031-2026-05-11-2026-modifica-la-resolucion-exenta-n-1286-de-13-de-mayo-de-2025-que-establece-condiciones-de-acceso-a-la-reserva-marina-islas-choros-y-damas-en-el-senti/
+lastmod del sitio: 2026-11-19T15:50:30+00:00
+Observado (Chile): 2026-11-20 08:30:38
+SHA-256 HTML     : 9EFEDE85DBCC6C80819583425542F2E5A424294E1EBA4C428319A13D03AEC9A4
+SHA-256 PDF      : FD927E1DF371651757783961BB162B6C9DB06C46C8692915A3A302B14977413F
+Archivo web      : https://web.archive.org/web/20261120113118/https://www.sernapesca.cl/normativas/res-ex-n-dnc-00031-2026-05-11-2026-modifica-la-resolucion-exenta-n-1286-de-13-de-mayo-de-2025-que-establece-condiciones-de-acceso-a-la-reserva-marina-islas-choros-y-damas-en-el-senti/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 
+Fecha del acto   : 
+Materia          : res ex n dn 01286 2025 13 05 2025 deja sin efecto resolucion exenta n 29 de fecha 9 de enero de 2019 del servicio nacional de pesca y acuicultura y establece condiciones de acceso a
+URL              : https://www.sernapesca.cl/normativas/res-ex-n-dn-01286-2025-13-05-2025-deja-sin-efecto-resolucion-exenta-n-29-de-fecha-9-de-enero-de-2019-del-servicio-nacional-de-pesca-y-acuicultura-y-establece-condiciones-de-acceso-a/
+lastmod del sitio: 2026-11-19T15:46:37+00:00
+Observado (Chile): 2026-11-20 08:31:44
+SHA-256 HTML     : 49079229B97261B401CA06C56DE4160EBDF05E0EF565D799576EA33D532B10D9
+SHA-256 PDF      : F1E499F4C07A5D010DC94FEA59A36A75704F512675E9752846D32DB5B4BA835D
+Archivo web      : https://web.archive.org/web/20261120113211/https://www.sernapesca.cl/normativas/res-ex-n-dn-01286-2025-13-05-2025-deja-sin-efecto-resolucion-exenta-n-29-de-fecha-9-de-enero-de-2019-del-servicio-nacional-de-pesca-y-acuicultura-y-establece-condiciones-de-acceso-a/
+----------------------------------------
+Tipo/Numero      : otro 
+Fecha del acto   : 
+Materia          : filipinas normas y reglamentos que regulan la seguridad alimentaria y la trazabilidad en la importacion de pescado y productos pesqueros acuaticos para el consumo humano
+URL              : https://www.sernapesca.cl/normativas/filipinas-normas-y-reglamentos-que-regulan-la-seguridad-alimentaria-y-la-trazabilidad-en-la-importacion-de-pescado-y-productos-pesqueros-acuaticos-para-el-consumo-humano/
+lastmod del sitio: 2026-11-19T12:16:07+00:00
+Observado (Chile): 2026-11-20 08:32:34
+SHA-256 HTML     : A5508AB5EC1C8B1DA0653A0BF9CE00ADFB0CFD5C5D0821FAD6F437DE03F967BD
+SHA-256 PDF      : 2A0D46F366828CA12F19CB1147124497A704092A3C4C212C9A8005521A12A5A3
+Archivo web      : https://web.archive.org/web/20261120113254/https://www.sernapesca.cl/normativas/filipinas-normas-y-reglamentos-que-regulan-la-seguridad-alimentaria-y-la-trazabilidad-en-la-importacion-de-pescado-y-productos-pesqueros-acuaticos-para-el-consumo-humano/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2604-2026
+Fecha del acto   : 
+Materia          : res ex n2604 declara area de plaga de caprella mutica en sectores maritimos que senala
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2604-declara-area-de-plaga-de-caprella-mutica-en-sectores-maritimos-que-senala/
+lastmod del sitio: 2026-11-19T14:09:32+00:00   (REEDICION; lastmod anterior: 2026-11-06T15:45:32+00:00)
+Observado (Chile): 2026-11-20 08:33:14
+SHA-256 HTML     : 32F7721F79DAF28984A6CBD942601FFF3F4C0267FFF5D7B901DD8B1848C8A086
+SHA-256 PDF      : 405352C8D813A3A663FB5F62FB4D67F8336AA3CC93D30B309A1AB07628DBE6F0
+Archivo web      : https://web.archive.org/web/20261120113426/https://www.sernapesca.cl/normativas/res-ex-n2604-declara-area-de-plaga-de-caprella-mutica-en-sectores-maritimos-que-senala/
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 0F1A6F85ACAE083A9E9405197C82F7D1377CABB1D0E1391D8D4FDB07CFB5113B

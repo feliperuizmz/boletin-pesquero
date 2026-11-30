@@ -1,30 +1,224 @@
 [
   {
-    "id": "SINID-cbf02698",
-    "rotulo": "Res. Ex. N° None",
-    "titulo": "RES. EXENTA N°:DNC-00056/2026 ESTABLECE PROCEDIMIENTO PARA LA CERTIFICACIÓN DE DESEMBARQUE, ACREDITACIÓN DE ORIGEN LEGAL Y CERTIFICACIÓN SANITARIA DE PRODUCTOS PESQUEROS PROVENIENTES DE RECURSO KRILL, TRANSBORDADOS EN ALTAMAR Y DEJA SIN EFECTO LA RESOLUCIÓN EXENTA N° 528 DE 2026, POR MOTIVO QUE INDICA",
-    "tituloOficial": "RES. EXENTA N°:DNC-00056/2026 ESTABLECE PROCEDIMIENTO PARA LA CERTIFICACIÓN DE DESEMBARQUE, ACREDITACIÓN DE ORIGEN LEGAL Y CERTIFICACIÓN SANITARIA DE PRODUCTOS PESQUEROS PROVENIENTES DE RECURSO KRILL, TRANSBORDADOS EN ALTAMAR Y DEJA SIN EFECTO LA RESOLUCIÓN EXENTA N° 528 DE 2026, POR MOTIVO QUE INDICA",
+    "id": "RES-2026-2846",
+    "rotulo": "Res. Ex. N° 2846-2026",
+    "titulo": "RAE Ñuble-Biobío: plazo al 15-12-2026 para comunicar cambios 2027",
+    "tituloOficial": "RAE Ñuble-Biobío: plazo al 15-12-2026 para comunicar cambios 2027",
     "titularAuto": false,
-    "tema": "Fiscalización y cumplimiento",
+    "tema": "Acceso al recurso y distribución de cuotas",
     "organo": "Subsecretaría de Pesca y Acuicultura",
     "relevancia": "destacado",
-    "resumen": null,
-    "resumenAuto": true,
+    "resumen": "Fija el 15 de diciembre de 2026, inclusive, como plazo fatal para que las organizaciones de pescadores artesanales sometidas al Régimen Artesanal de Extracción comuniquen por escrito las variaciones de pescadores o embarcaciones para 2027, respecto de la Res. Ex. N° 58/2026 (anchoveta y sardina común, Ñuble y Biobío), con carta firmada por la directiva y el listado de afiliados y embarcaciones.",
+    "resumenAuto": false,
     "primigenia": {
-      "id": "RES-2026-528",
-      "rotulo": "Res. Ex. N° 528/2026",
-      "cita": "RESOLUCIÓN EXENTA N° 528 DE 2026",
-      "origen": "titulo",
-      "titulo": "Establece procedimiento piloto de certificación del desembarque y acreditacion de origen legal remota en altamar y deja sin efecto resolución exenta n 460 de 2",
-      "enlace": "https://www.sernapesca.cl/normativas/res-ex-n-528-17-02-2026-establece-procedimiento-piloto-de-certificacion-del-desembarque-y-acreditacion-de-origen-legal-remota-en-altamar-y-deja-sin-efecto-resolucion-exenta-n-460-de-2/",
+      "id": "RES-2026-58",
+      "rotulo": "Res. Ex. N° 58/2026",
+      "cita": "Resolución Exenta N° 58 de 2026",
+      "origen": "resolutivo",
+      "titulo": "Distribución historica de la fracción artesanal de pesquerías de anchoveta y sardina comun en las regiones de nuble y del biobio año 2026…",
+      "enlace": "https://www.sernapesca.cl/normativas/res-ex-n-58-12-01-2026-distribucion-historica-de-la-fraccion-artesanal-de-pesquerias-de-anchoveta-y-sardina-comun-en-las-regiones-de-nuble-y-del-biobio-ano-2026/",
       "fuente": "sernapesca.cl"
     },
     "situacion": null,
-    "dictacion": null,
-    "subpesca": "16-11-2026",
+    "dictacion": "30-11-2026",
+    "subpesca": "30-11-2026",
     "sernapesca": null,
-    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131526_documento.pdf?ts=1794839672",
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131692_documento.pdf?ts=1796065779",
     "urlSernapesca": null,
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Sernapesca",
+      "nota": "Publicado en el sitio de Subpesca el 30-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+    },
+    "ediciones": [
+      "M-2026-11"
+    ],
+    "ultimaObservacion": "2026-11-30 17:08:20",
+    "primeraObservacion": "2026-11-30 17:08:20",
+    "observaciones": 1
+  },
+  {
+    "id": "RES-2026-2845",
+    "rotulo": "Res. Ex. N° 2845-2026",
+    "titulo": "Nuevas tablas de distribución histórica de las fracciones artesanales de anchoveta y sardina común 2026",
+    "tituloOficial": "Nuevas tablas de distribución histórica de las fracciones artesanales de anchoveta y sardina común 2026",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Modifica la Res. Ex. N° 2989/2025, que estableció la distribución histórica de las fracciones artesanales 2026 de anchoveta y sardina común de Valparaíso a Los Lagos, reemplazando las tablas de su numeral 1 (fracción artesanal histórica de anchoveta: 173.667 t).",
+    "resumenAuto": false,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "30-11-2026",
+    "subpesca": "30-11-2026",
+    "sernapesca": null,
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131691_documento.pdf?ts=1796065603",
+    "urlSernapesca": null,
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Sernapesca",
+      "nota": "Publicado en el sitio de Subpesca el 30-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+    },
+    "ediciones": [
+      "M-2026-11"
+    ],
+    "ultimaObservacion": "2026-11-30 17:08:00",
+    "primeraObservacion": "2026-11-30 17:08:00",
+    "observaciones": 1
+  },
+  {
+    "id": "RES-2026-2843",
+    "rotulo": "Res. Ex. N° 2843-2026",
+    "titulo": "Autoriza al Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines Nueva Esperanza de Puerto Bonito, R.U.T",
+    "tituloOficial": "Autoriza instalación de colectores",
+    "titularAuto": true,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Autorízase al Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines Nueva Esperanza de Puerto Bonito, R.U.T. N.º 73.593.300 - 0, inscrito en el Registro Pesquero Artesanal bajo el N.º 6.576, de fecha 11 de enero de…",
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "30-11-2026",
+    "subpesca": "30-11-2026",
+    "sernapesca": null,
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131678_documento.pdf?ts=1796046157",
+    "urlSernapesca": null,
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Sernapesca",
+      "nota": "Publicado en el sitio de Subpesca el 30-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+    },
+    "ediciones": [],
+    "ultimaObservacion": "2026-11-30 17:07:43",
+    "primeraObservacion": "2026-11-30 17:07:43",
+    "observaciones": 1
+  },
+  {
+    "id": "RES-2026-2844",
+    "rotulo": "Res. Ex. N° 2844-2026",
+    "titulo": "Nueva tabla de distribución regional del aumento de fracción artesanal de anchoveta y sardina común 2026",
+    "tituloOficial": "Nueva tabla de distribución regional del aumento de fracción artesanal de anchoveta y sardina común 2026",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Modifica la Res. Ex. N° 3050/2025, que distribuyó el aumento de fracción artesanal derivado de la Ley N° 21.752 para anchoveta y sardina común entre las regiones de Valparaíso y Los Lagos, reemplazando la tabla de su numeral 1 (cuota objetivo del aumento: 26.718 t de anchoveta y 25.292 t de sardina común).",
+    "resumenAuto": false,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "30-11-2026",
+    "subpesca": "30-11-2026",
+    "sernapesca": null,
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131676_documento.pdf?ts=1796045881",
+    "urlSernapesca": null,
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Sernapesca",
+      "nota": "Publicado en el sitio de Subpesca el 30-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+    },
+    "ediciones": [
+      "M-2026-11"
+    ],
+    "ultimaObservacion": "2026-11-30 17:07:34",
+    "primeraObservacion": "2026-11-30 17:07:34",
+    "observaciones": 1
+  },
+  {
+    "id": "RES-2026-2761",
+    "rotulo": "Res. Ex. N° 2761-2026",
+    "titulo": "Nómina de pesquerías artesanales: abre la inscripción del pelillo de Isla Santa María",
+    "tituloOficial": "Nómina de pesquerías artesanales: abre la inscripción del pelillo de Isla Santa María",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Modifica el numeral 1° de la Res. Ex. N° 2019/2025 (nómina nacional de pesquerías artesanales): en la parte quinta, pesquería de pelillo en Isla Santa María incorporada por la Res. Ex. N° 2458/2026, agrega que la pesquería queda abierta a la inscripción de quienes cumplan los requisitos.",
+    "resumenAuto": false,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "20-11-2026",
+    "subpesca": "23-11-2026",
+    "sernapesca": null,
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131599_documento.pdf?ts=1795436416",
+    "urlSernapesca": null,
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Sernapesca",
+      "nota": "Publicado en el sitio de Subpesca el 23-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+    },
+    "ediciones": [
+      "M-2026-11"
+    ],
+    "ultimaObservacion": "2026-11-23 17:00:47",
+    "primeraObservacion": "2026-11-23 17:00:47",
+    "observaciones": 1
+  },
+  {
+    "id": "RES-2026-2739",
+    "rotulo": "Res. Ex. N° 2739-2026",
+    "titulo": "Informa lo que Indica para los Efectos del Artículo 55 N de la Ley General de Pesca y Acuicultura",
+    "tituloOficial": "Informa lo que Indica para los Efectos del Artículo 55 N de la Ley General de Pesca y Acuicultura",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Los coeficientes de participación en el marco del Régimen Artesanal de Extracción de La Región del Biobío, así como las toneladas que representen el total de las cuotas de extracción que la embarcación artesanal CHALLENGER (RPA 704909)…",
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "19-11-2026",
+    "subpesca": "19-11-2026",
+    "sernapesca": null,
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131570_documento.pdf?ts=1795119298",
+    "urlSernapesca": null,
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Sernapesca",
+      "nota": "Publicado en el sitio de Subpesca el 19-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+    },
+    "ediciones": [],
+    "ultimaObservacion": "2026-11-20 08:34:56",
+    "primeraObservacion": "2026-11-20 08:34:56",
+    "observaciones": 1
+  },
+  {
+    "id": "SINID-02536fd7",
+    "rotulo": "otro N° None",
+    "titulo": "Filipinas normas y reglamentos que regulan la seguridad alimentaria y la trazabilidad en la importacion de pescado y productos pesqueros acuaticos para el consumo humano",
+    "tituloOficial": "Filipinas normas y reglamentos que regulan la seguridad alimentaria y la trazabilidad en la importacion de pescado y productos pesqueros acuaticos para el consumo humano",
+    "titularAuto": false,
+    "tema": "Acuicultura",
+    "organo": "Servicio Nacional de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": null,
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": null,
+    "subpesca": null,
+    "sernapesca": null,
+    "urlSubpesca": null,
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/filipinas-normas-y-reglamentos-que-regulan-la-seguridad-alimentaria-y-la-trazabilidad-en-la-importacion-de-pescado-y-productos-pesqueros-acuaticos-para-el-consumo-humano/",
     "do": null,
     "estado": {
       "clave": "sin",
@@ -34,40 +228,42 @@
       "nota": "Aún no consta la publicación del texto íntegro en ninguno de los dos sitios."
     },
     "ediciones": [],
-    "ultimaObservacion": "2026-11-16 17:30:43",
-    "primeraObservacion": "2026-11-16 17:30:43",
+    "ultimaObservacion": "2026-11-20 08:32:34",
+    "primeraObservacion": "2026-11-20 08:32:34",
     "observaciones": 1
   },
   {
     "id": "RES-2026-56",
-    "rotulo": "Res. Ex. N° DN-56/2026",
-    "titulo": "Establece procedimiento para la certificacion del desembarque de productos pesqueros provenientes de krill transbordados en altamar",
-    "tituloOficial": "Establece procedimiento para la certificacion del desembarque de productos pesqueros provenientes de krill transbordados en altamar",
+    "rotulo": "Res. Ex. N° DNC-00056/2026",
+    "titulo": "Fija el procedimiento de certificación del krill transbordado en altamar",
+    "tituloOficial": "Fija el procedimiento de certificación del krill transbordado en altamar",
     "titularAuto": false,
     "tema": "Fiscalización y cumplimiento",
     "organo": "Servicio Nacional de Pesca y Acuicultura",
     "relevancia": "destacado",
-    "resumen": null,
-    "resumenAuto": true,
+    "resumen": "Resolución Exenta DNC-00056/2026 del Servicio (13-11-2026): procedimiento de certificación de desembarque, acreditación de origen legal y certificación sanitaria de los productos de krill transbordados en altamar; deja sin efecto la Res. Ex. N° 528 de 2026.",
+    "resumenAuto": false,
     "primigenia": null,
     "situacion": null,
     "dictacion": "13-11-2026",
-    "subpesca": null,
+    "subpesca": "16-11-2026",
     "sernapesca": "16-11-2026",
-    "urlSubpesca": null,
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131526_documento.pdf?ts=1794839672",
     "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n-56-13-11-2026-establece-procedimiento-para-la-certificacion-del-desembarque-de-productos-pesqueros-provenientes-de-krill-transbordados-en-altamar/",
     "do": null,
     "estado": {
-      "clave": "pendiente",
-      "color": "#B0186E",
-      "rotulo": "Pendiente de entrada en vigencia",
-      "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 16-11-2026. Al 18-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "16-11-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
     },
-    "ediciones": [],
-    "ultimaObservacion": "2026-11-16 17:29:57",
+    "ediciones": [
+      "M-2026-11"
+    ],
+    "ultimaObservacion": "2026-11-16 17:30:43",
     "primeraObservacion": "2026-11-16 17:29:57",
-    "observaciones": 1
+    "observaciones": 2
   },
   {
     "id": "RES-2026-2675",
@@ -82,21 +278,29 @@
     "resumenAuto": false,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "12-11-2026",
     "subpesca": "12-11-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131505_documento.pdf?ts=1794508608",
     "urlSernapesca": null,
-    "do": null,
+    "do": {
+      "fecha": "2026-11-25",
+      "cve": "2904481",
+      "pdf": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/25/44608/01/2904481.pdf",
+      "titulo": "Extracto de resolución exenta número 2.675, de 2026.- Establece criterios de distribución y ponderaciones pesquerías artesanales de Anchoveta y Jurel Región de Coquimbo para efectos del artículo 55 J de la Ley General de Pesca y Acuicultura, años 2027-2036",
+      "rotulo": "Extracto en el Diario Oficial",
+      "textoIntegroDO": false
+    },
     "estado": {
       "clave": "pendiente",
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 12-11-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 12-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
     "ultimaObservacion": "2026-11-12 21:55:37",
     "primeraObservacion": "2026-11-12 21:55:37",
@@ -126,10 +330,11 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 12-11-2026. Al 18-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 12-11-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
     "ultimaObservacion": "2026-11-12 21:54:30",
     "primeraObservacion": "2026-11-12 21:54:30",
@@ -153,16 +358,24 @@
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131420_documento.pdf?ts=1793906466",
     "urlSernapesca": null,
-    "do": null,
+    "do": {
+      "fecha": "2026-11-25",
+      "cve": "2903501",
+      "pdf": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/25/44608/01/2903501.pdf",
+      "titulo": "Extracto de resolución exenta número 2.609, de 2026.- Modifica distribución temporal de la cuota de captura de los recursos Huiro negro en la provincia de Huasco y Huiro palo en las provincias de Chañaral y Copiapó, Región de Atacama, año 2026",
+      "rotulo": "Extracto en el Diario Oficial",
+      "textoIntegroDO": false
+    },
     "estado": {
       "clave": "pendiente",
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 05-11-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 05-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
     "ultimaObservacion": "2026-11-06 14:31:57",
     "primeraObservacion": "2026-11-06 14:31:57",
@@ -189,7 +402,7 @@
       "verificado": "2026-11-16: PDF de Subpesca de 24 páginas (resolución de 3 páginas e Informe Técnico N° 841/2026 a continuación); PDF de Sernapesca de 3 páginas, solo la resolución, SHA-256 distinto. Página de Sernapesca publicada el 06-11-2026 (JSON-LD). Decisión de Felipe de informar la situación sin calificar la vigencia (16-11-2026).",
       "notaCorta": "Subpesca publicó la resolución con el Informe Técnico N° 841/2026 (05-11, 24 páginas); Sernapesca, solo la resolución (06-11, 3 páginas), sin el informe que ella ordena publicar."
     },
-    "dictacion": null,
+    "dictacion": "04-11-2026",
     "subpesca": "05-11-2026",
     "sernapesca": "06-11-2026",
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131419_documento.pdf?ts=1793906328",
@@ -203,11 +416,12 @@
       "nota": "Subpesca publicó la resolución con el Informe Técnico N° 841/2026 (05-11, 24 páginas); Sernapesca, solo la resolución (06-11, 3 páginas), sin el informe que ella ordena publicar."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
-    "ultimaObservacion": "2026-11-06 14:31:46",
+    "ultimaObservacion": "2026-11-20 08:33:14",
     "primeraObservacion": "2026-11-06 14:30:42",
-    "observaciones": 2
+    "observaciones": 3
   },
   {
     "id": "DEC-2026-191",
@@ -230,7 +444,7 @@
       "fuente": "sernapesca.cl"
     },
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "29-10-2026",
     "subpesca": "03-11-2026",
     "sernapesca": "03-11-2026",
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131402_documento.pdf?ts=1793708694",
@@ -251,7 +465,8 @@
       "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
     "ultimaObservacion": "2026-11-04 08:33:35",
     "primeraObservacion": "2026-11-03 17:00:44",
@@ -278,7 +493,7 @@
       "verificado": "2026-11-16: PDF de Subpesca de 64 páginas (resolución firmada por el Subsecretario en la 36 e Informe Técnico (D.Ac.) N° 832/2026 a continuación); PDF de Sernapesca de 36 páginas, termina en la firma, SHA-256 distinto. Página de Sernapesca publicada el 03-11-2026 (JSON-LD). Decisión de Felipe de informar la situación sin calificar la vigencia (16-11-2026).",
       "notaCorta": "Subpesca publicó la resolución con el Informe Técnico (D.Ac.) N° 832/2026 (03-11, 64 páginas); Sernapesca, solo la resolución (03-11, 36 páginas), sin el informe que ella ordena publicar."
     },
-    "dictacion": null,
+    "dictacion": "02-11-2026",
     "subpesca": "03-11-2026",
     "sernapesca": "03-11-2026",
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131399_documento.pdf?ts=1793704799",
@@ -292,7 +507,8 @@
       "nota": "Subpesca publicó la resolución con el Informe Técnico (D.Ac.) N° 832/2026 (03-11, 64 páginas); Sernapesca, solo la resolución (03-11, 36 páginas), sin el informe que ella ordena publicar."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
     "ultimaObservacion": "2026-11-04 08:31:30",
     "primeraObservacion": "2026-11-03 08:30:35",
@@ -311,7 +527,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "30-10-2026",
     "subpesca": "02-11-2026",
     "sernapesca": "02-11-2026",
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131392_documento.pdf?ts=1793617405",
@@ -342,7 +558,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "30-10-2026",
     "subpesca": "02-11-2026",
     "sernapesca": "02-11-2026",
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131393_documento.pdf?ts=1793617633",
@@ -363,7 +579,8 @@
       "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
     "ultimaObservacion": "2026-11-04 08:37:17",
     "primeraObservacion": "2026-11-02 17:00:49",
@@ -382,7 +599,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "30-10-2026",
     "subpesca": "30-10-2026",
     "sernapesca": "02-11-2026",
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131389_documento.pdf?ts=1793386996",
@@ -413,7 +630,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "29-10-2026",
     "subpesca": "30-10-2026",
     "sernapesca": "02-11-2026",
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131388_documento.pdf?ts=1793384558",
@@ -434,7 +651,8 @@
       "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
     "ultimaObservacion": "2026-11-02 17:07:30",
     "primeraObservacion": "2026-10-30 17:04:16",
@@ -462,7 +680,7 @@
       "fechaActo": "26-12-2025"
     },
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "30-10-2026",
     "subpesca": "30-10-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131386_documento.pdf?ts=1793365621",
@@ -473,10 +691,11 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 30-10-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 30-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
     "ultimaObservacion": "2026-10-30 17:04:07",
     "primeraObservacion": "2026-10-30 17:04:07",
@@ -495,7 +714,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "29-10-2026",
     "subpesca": "30-10-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131383_documento.pdf?ts=1793359489",
@@ -506,10 +725,11 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 30-10-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 30-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
     "ultimaObservacion": "2026-10-30 17:02:36",
     "primeraObservacion": "2026-10-30 17:02:36",
@@ -557,7 +777,8 @@
       "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
     "ultimaObservacion": "2026-11-13 17:02:35",
     "primeraObservacion": "2026-10-29 08:31:51",
@@ -576,7 +797,7 @@
     "resumenAuto": false,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "28-10-2026",
     "subpesca": "28-10-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131369_documento.pdf?ts=1793214072",
@@ -594,10 +815,11 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 28-10-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 28-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
-      "I-3"
+      "I-3",
+      "M-2026-11"
     ],
     "ultimaObservacion": "2026-10-29 08:31:41",
     "primeraObservacion": "2026-10-29 08:31:41",
@@ -627,7 +849,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 13-10-2026. Al 18-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 13-10-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -660,7 +882,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 24-09-2026. Al 18-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 24-09-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -701,7 +923,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 16-04-2026. Al 18-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 16-04-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-10-23 17:01:41",
@@ -739,7 +961,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 14-04-2026. Al 18-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 14-04-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-10-23 17:01:20",
@@ -770,7 +992,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 20-08-2026. Al 18-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 20-08-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-10-23 17:01:11",
@@ -795,7 +1017,7 @@
       "origen": "titulo"
     },
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "22-10-2026",
     "subpesca": "22-10-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131318_documento.pdf?ts=1792696232",
@@ -813,7 +1035,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 22-10-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 22-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -844,7 +1066,7 @@
       "fechaActo": "26-12-2025"
     },
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "22-10-2026",
     "subpesca": "22-10-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131317_documento.pdf?ts=1792694185",
@@ -862,7 +1084,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 22-10-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 22-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -892,7 +1114,7 @@
       "fuente": "sernapesca.cl"
     },
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "15-10-2026",
     "subpesca": "16-10-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131261_documento.pdf?ts=1792151465",
@@ -910,7 +1132,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 16-10-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 16-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -955,7 +1177,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 13-10-2026. Al 18-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 13-10-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -995,12 +1217,12 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 08-10-2026. Al 18-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 08-10-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [],
-    "ultimaObservacion": "2026-10-08 17:01:53",
+    "ultimaObservacion": "2026-11-27 18:13:11",
     "primeraObservacion": "2026-10-08 17:01:53",
-    "observaciones": 1
+    "observaciones": 2
   },
   {
     "id": "RES-2026-3045",
@@ -1033,7 +1255,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 08-10-2026. Al 18-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 08-10-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-10-08 17:00:30",
@@ -1194,7 +1416,7 @@
       "origen": "titulo"
     },
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "05-10-2026",
     "subpesca": "05-10-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131180_documento.pdf?ts=1791211557",
@@ -1212,7 +1434,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 05-10-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 05-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1242,7 +1464,7 @@
       "fuente": "sernapesca.cl"
     },
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "05-10-2026",
     "subpesca": "05-10-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131178_documento.pdf?ts=1791210039",
@@ -1260,7 +1482,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 05-10-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 05-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1289,7 +1511,7 @@
       "fuenteSernapesca": "https://www.sernapesca.cl/manuales_y_publicaciones/control-de-ingresos/",
       "verificado": "2026-10-23: PDF de Sernapesca de 17 páginas, texto idéntico a las primeras 17 del de Subpesca (resolución completa y firmada); las páginas 18 a 20 del de Subpesca son el Informe Técnico (D.Ac.) N° 714. Last-Modified del PDF: 02-10-2026 11:39 GMT; página modificada el 20-10-2026."
     },
-    "dictacion": null,
+    "dictacion": "01-10-2026",
     "subpesca": "02-10-2026",
     "sernapesca": "02-10-2026",
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131164_documento.pdf?ts=1790946597",
@@ -1385,7 +1607,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 02-10-2026. Al 18-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 02-10-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1455,7 +1677,7 @@
     "resumenAuto": false,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "25-09-2026",
     "subpesca": "28-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131095_documento.pdf?ts=1790604420",
@@ -1473,7 +1695,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 28-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 28-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1679,7 +1901,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "14-09-2026",
     "subpesca": "14-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131027_documento.pdf?ts=1789395144",
@@ -1697,7 +1919,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-15 08:39:51",
@@ -1717,7 +1939,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "14-09-2026",
     "subpesca": "14-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131029_documento.pdf?ts=1789395315",
@@ -1735,7 +1957,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-15 08:39:48",
@@ -1793,7 +2015,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "14-09-2026",
     "subpesca": "14-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131025_documento.pdf?ts=1789394914",
@@ -1811,7 +2033,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-15 08:39:41",
@@ -1831,7 +2053,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "14-09-2026",
     "subpesca": "14-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131028_documento.pdf?ts=1789395226",
@@ -1849,7 +2071,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-15 08:39:38",
@@ -1889,7 +2111,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-1"
@@ -1911,7 +2133,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "14-09-2026",
     "subpesca": "14-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131026_documento.pdf?ts=1789395056",
@@ -1929,7 +2151,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-15 08:39:32",
@@ -1949,7 +2171,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "14-09-2026",
     "subpesca": "14-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131031_documento.pdf?ts=1789398810",
@@ -1967,7 +2189,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-1"
@@ -1989,7 +2211,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "14-09-2026",
     "subpesca": "14-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131022_documento.pdf?ts=1789389559",
@@ -2007,7 +2229,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-1"
@@ -2037,7 +2259,7 @@
       "fuente": "sernapesca.cl"
     },
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "14-09-2026",
     "subpesca": "14-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131024_documento.pdf?ts=1789389818",
@@ -2055,7 +2277,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -2160,7 +2382,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "10-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-130986_documento.pdf?ts=1789050384",
@@ -2178,7 +2400,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:28:19",
@@ -2198,7 +2420,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "10-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-130991_documento.pdf?ts=1789051041",
@@ -2216,7 +2438,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:28:09",
@@ -2236,7 +2458,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "10-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-130992_documento.pdf?ts=1789051159",
@@ -2254,7 +2476,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:59",
@@ -2274,7 +2496,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "10-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-130995_documento.pdf?ts=1789064789",
@@ -2292,7 +2514,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:56",
@@ -2312,7 +2534,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "10-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-130996_documento.pdf?ts=1789064876",
@@ -2330,7 +2552,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:53",
@@ -2355,7 +2577,7 @@
       "origen": "titulo"
     },
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "11-09-2026",
     "subpesca": "11-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131009_documento.pdf?ts=1789138679",
@@ -2373,7 +2595,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-1"
@@ -2395,7 +2617,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "11-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131007_documento.pdf?ts=1789125765",
@@ -2413,7 +2635,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:47",
@@ -2433,7 +2655,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "10-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-130993_documento.pdf?ts=1789051262",
@@ -2451,7 +2673,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:43",
@@ -2471,7 +2693,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "10-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-130997_documento.pdf?ts=1789065143",
@@ -2489,7 +2711,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:39",
@@ -2509,7 +2731,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "10-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-130998_documento.pdf?ts=1789065265",
@@ -2527,7 +2749,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:34",
@@ -2547,7 +2769,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "10-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-130987_documento.pdf?ts=1789050501",
@@ -2565,7 +2787,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:24",
@@ -2585,7 +2807,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "11-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131006_documento.pdf?ts=1789125637",
@@ -2603,7 +2825,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:15",
@@ -2623,7 +2845,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "10-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-130994_documento.pdf?ts=1789051347",
@@ -2641,7 +2863,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:07",
@@ -2661,7 +2883,7 @@
     "resumenAuto": true,
     "primigenia": null,
     "situacion": null,
-    "dictacion": null,
+    "dictacion": "10-09-2026",
     "subpesca": "10-09-2026",
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-130990_documento.pdf?ts=1789050952",
@@ -2679,7 +2901,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 18-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:26:56",
