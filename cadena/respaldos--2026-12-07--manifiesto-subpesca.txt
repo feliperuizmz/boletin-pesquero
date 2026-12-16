@@ -1,0 +1,58 @@
+﻿MANIFIESTO DE OBSERVACION - Subpesca (textos integros)
+Fecha de corrida (Chile): 2026-12-07 17:00:45
+Fuente: https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: EF5C294D4BB53CF4BBB57527290F91931A36B5EA17C9EAC1BD169897D6C4C863
+Actos observados por primera vez: 6
+
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2898-2026
+Publicado en web   : 07-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-07 17:00:46
+Materia            : Res. Ex. N° 2898-2026 Modifica Res. Ex. N° 3025-2025 Distribución Histórica RAE Los Ríos Pesquerías de Anchoveta, Sardina Común, Año 2026. (Publicado en Página Web 07-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131765_documento.pdf?ts=1796650369
+SHA-256 PDF        : 88C3A8D03BAB3A9E5D9C9347971855C73CC90991B131D45DFD6BEC6C3F4A1544
+Archivo web        : https://web.archive.org/web/20261207200047/https://www.subpesca.cl/portal/615/articles-131765_documento.pdf?ts=1796650369
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2899-2026
+Publicado en web   : 07-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-07 17:01:00
+Materia            : Res. Ex. N° 2899-2026 Modifica Res. Ex. N° 3000-2025 Distribución Histórica de la Fracción Artesanal de Pesquería de Anchoveta, Sardina común y Jurel, Región de Los Lagos, año 2026. (Publicado en Página Web 07-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131766_documento.pdf?ts=1796650528
+SHA-256 PDF        : C3299AE031B39CF2F5B1896F6C47A39E9F29BF4014A741FCB32C72D17CC7DBE9
+Archivo web        : https://web.archive.org/web/20261207200101/https://www.subpesca.cl/portal/615/articles-131766_documento.pdf?ts=1796650528
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2900-2026
+Publicado en web   : 07-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-07 17:01:14
+Materia            : Res. Ex. N° 2900-2026 Complementa Res. Ex. N° 157-2026 Establece Reglas de Utilización del Aumento Regional de la Fracción Artesanal, Ley N° 21.752, para el Recurso Sardina común y Anchoveta, Para las Regiones de Valparaíso a Los Lagos. (Publicado en Página Web 07-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131767_documento.pdf?ts=1796652460
+SHA-256 PDF        : 1C89EDD815D7CE77EAFEDD8A03844C294C88FAD4962F044C715A58DB305DD4F8
+Archivo web        : https://web.archive.org/web/20261207200114/https://www.subpesca.cl/portal/615/articles-131767_documento.pdf?ts=1796652460
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2901-2026
+Publicado en web   : 07-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-07 17:01:27
+Materia            : Res. Ex. N° 2901-2026 Modifica Res. Ex. N° 58-2026 Distribución de la Fracción Artesanal de Pesquerías de Anchoveta y Sardina Común en las Regiones del Ñuble y del Biobío, Año 2026. (Publicado en Página Web 07-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131768_documento.pdf?ts=1796652579
+SHA-256 PDF        : AEE0ABA112A564943BC0B8127727C0BFE62CF625E8E7C4BCDF3F5C8684DD49D0
+Archivo web        : https://web.archive.org/web/20261207200152/https://www.subpesca.cl/portal/615/articles-131768_documento.pdf?ts=1796652579
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2916-2026
+Publicado en web   : 07-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-07 17:02:06
+Materia            : Res. Ex. Nº 2916-2026 Modifica N° 3036-2025 Distribución Histórica de la Fracción Artesanal de Pesquerías de Anchoveta, Sardina común y Jurel, en la Región de Valparaíso, año 2026. (Publicado en Página Web 07-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131771_documento.pdf?ts=1796667999
+SHA-256 PDF        : 815349685951E3042AABB0F6658CE0EE52282F2CA1BF2B04C870040D660B6959
+Archivo web        : https://web.archive.org/web/20261207200209/https://www.subpesca.cl/portal/615/articles-131771_documento.pdf?ts=1796667999
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2917-2026
+Publicado en web   : 07-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-07 17:02:19
+Materia            : Res. Ex. N° 2917-2026 Modifica Res. Ex. N° 3037-2025 Distribución Histórica de la Fracción Artesanal de Pesquerías de Anchoveta y Sardina común en la Región del Maule, año 2026. (Publicado en Página Web 07-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131772_documento.pdf?ts=1796668120
+SHA-256 PDF        : 55EEC3946F33C58CE6AD44DDACA8CFCD32215444A86534C925FB26457EE27849
+Archivo web        : https://web.archive.org/web/20261207200221/https://www.subpesca.cl/portal/615/articles-131772_documento.pdf?ts=1796668120
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 9211D714DCBF114A2C817A55F43981AB57750D79758784CEAB3784B51A05DEE3

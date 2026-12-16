@@ -1,0 +1,300 @@
+﻿MANIFIESTO DE OBSERVACION - Boletin juridico pesquero
+Fecha de corrida (Chile): 2026-12-07 08:30:11
+Fuente: sitemaps publicos de sernapesca.cl
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 5D84D2FF1929D64E7AA689314A64D4AD23D437F9E2860CD559DD34AA00B2C016
+Actos observados por primera vez: 29
+
+----------------------------------------
+Tipo/Numero      : Decreto 202600230
+Fecha del acto   : 
+Materia          : dto ex n202600230 suspende inicio de veda biologica de raya volantin y raya espinosa en area y periodo que indica
+URL              : https://www.sernapesca.cl/normativas/dto-ex-n202600230-suspende-inicio-de-veda-biologica-de-raya-volantin-y-raya-espinosa-en-area-y-periodo-que-indica/
+lastmod del sitio: 2026-12-04T21:16:39+00:00
+Observado (Chile): 2026-12-07 08:30:47
+SHA-256 HTML     : 015A485804EAFE41E07BBEC72E1E4671A77BE27C89ED7D00252478A2163DEAE5
+SHA-256 PDF      : 38B08C028C5AB50C143DEB23FE13BCB7E53E2CB293AE59FD7DE990E4EEEFAEA9
+Archivo web      : https://web.archive.org/web/20261207113142/https://www.sernapesca.cl/normativas/dto-ex-n202600230-suspende-inicio-de-veda-biologica-de-raya-volantin-y-raya-espinosa-en-area-y-periodo-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-658
+Fecha del acto   : 
+Materia          : res ex ne 2026 658 autoriza a centro de estudios avanzados en zonas aridas o ceaza para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-658-autoriza-a-centro-de-estudios-avanzados-en-zonas-aridas-o-ceaza-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T21:14:24+00:00
+Observado (Chile): 2026-12-07 08:32:05
+SHA-256 HTML     : 8EA1E7A24BBA8906F0B69EA8EF2DEA4449898C433E5DE319D9C22B5B0CC582DA
+SHA-256 PDF      : AB848C1076635750DDAFF190B394C3501FA857C7AFF208F70DFF04B27C6E60AB
+Archivo web      : https://web.archive.org/web/20261207113227/https://www.sernapesca.cl/normativas/res-ex-ne-2026-658-autoriza-a-centro-de-estudios-avanzados-en-zonas-aridas-o-ceaza-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Decreto 202600206
+Fecha del acto   : 
+Materia          : dto ex n202600206 oficializa la nominacion de representantes de la sociedad chilena de ciencias del mar ante el consejo de investigacion pesquera y de acuicultura por el periodo que se indic
+URL              : https://www.sernapesca.cl/normativas/dto-ex-n202600206-oficializa-la-nominacion-de-representantes-de-la-sociedad-chilena-de-ciencias-del-mar-ante-el-consejo-de-investigacion-pesquera-y-de-acuicultura-por-el-periodo-que-se-indic/
+lastmod del sitio: 2026-12-04T21:12:37+00:00
+Observado (Chile): 2026-12-07 08:32:51
+SHA-256 HTML     : 99517BDBD7CD8E3B1692985B95CDE25FEAFB5A92B6CE2BEAC3A29737E0A0AC0B
+SHA-256 PDF      : 780B449C3B2450FA0BCBB83C0E51C373587D0584C1FD4E186090D3780642B1C9
+Archivo web      : https://web.archive.org/web/20261207113313/https://www.sernapesca.cl/normativas/dto-ex-n202600206-oficializa-la-nominacion-de-representantes-de-la-sociedad-chilena-de-ciencias-del-mar-ante-el-consejo-de-investigacion-pesquera-y-de-acuicultura-por-el-periodo-que-se-indic/
+----------------------------------------
+Tipo/Numero      : Decreto 202600205
+Fecha del acto   : 
+Materia          : dto ex n202600205 oficializa nominacion de representantes del comite oceanografico nacional ante el consejo de investigacion pesquera y de acuicultura por periodo que indical
+URL              : https://www.sernapesca.cl/normativas/dto-ex-n202600205-oficializa-nominacion-de-representantes-del-comite-oceanografico-nacional-ante-el-consejo-de-investigacion-pesquera-y-de-acuicultura-por-periodo-que-indical/
+lastmod del sitio: 2026-12-04T21:10:40+00:00
+Observado (Chile): 2026-12-07 08:33:38
+SHA-256 HTML     : 6BD2BED3293A81427FD163FCDCABF56121B68B49B93F695C7D8C490DC1095E92
+SHA-256 PDF      : DF66F18F15A238B23FD15AACE920BB40540F1B3BD08AC2475A3EE2ECF8F8B174
+Archivo web      : https://web.archive.org/web/20261207113400/https://www.sernapesca.cl/normativas/dto-ex-n202600205-oficializa-nominacion-de-representantes-del-comite-oceanografico-nacional-ante-el-consejo-de-investigacion-pesquera-y-de-acuicultura-por-periodo-que-indical/
+----------------------------------------
+Tipo/Numero      : otro 
+Fecha del acto   : 
+Materia          : dto sup n89 acepta renuncias presentadas por los integrantes del consejo zonal de pesca de la region de aysen del general carlos ibanez del campo y oficializa nominacion definitiva de los nu
+URL              : https://www.sernapesca.cl/normativas/dto-sup-n89-acepta-renuncias-presentadas-por-los-integrantes-del-consejo-zonal-de-pesca-de-la-region-de-aysen-del-general-carlos-ibanez-del-campo-y-oficializa-nominacion-definitiva-de-los-nu/
+lastmod del sitio: 2026-12-04T21:07:52+00:00
+Observado (Chile): 2026-12-07 08:34:21
+SHA-256 HTML     : 062B223CA73EF77FD25FE4BA3B08AEBB050A692226B9D2256816D69BB46CAFC3
+SHA-256 PDF      : FA494DC0C0570DB989F79845748F425BB0416C48A15465D2921F0D3F4554CA1E
+Archivo web      : https://web.archive.org/web/20261207113447/https://www.sernapesca.cl/normativas/dto-sup-n89-acepta-renuncias-presentadas-por-los-integrantes-del-consejo-zonal-de-pesca-de-la-region-de-aysen-del-general-carlos-ibanez-del-campo-y-oficializa-nominacion-definitiva-de-los-nu/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2863-2026
+Fecha del acto   : 
+Materia          : res ex n2863 establece nomina de especies objetivo de fauna acompanante y de pesca incidental sometidas a los articulos 7a 7b y 7c de la ley general de pesca y acuicultur
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2863-establece-nomina-de-especies-objetivo-de-fauna-acompanante-y-de-pesca-incidental-sometidas-a-los-articulos-7a-7b-y-7c-de-la-ley-general-de-pesca-y-acuicultur/
+lastmod del sitio: 2026-12-04T21:05:25+00:00
+Observado (Chile): 2026-12-07 08:35:12
+SHA-256 HTML     : E4B96772BA3B9B9584D7E2C0479DB63602E0EA4A9F985BACDCBA7C6E3BFE4063
+SHA-256 PDF      : 29A1510C40007FC01A9115AA713E32A0A572286FBB76B24C8D1DAAB024CE3F47
+Archivo web      : https://web.archive.org/web/20261207113635/https://www.sernapesca.cl/normativas/res-ex-n2863-establece-nomina-de-especies-objetivo-de-fauna-acompanante-y-de-pesca-incidental-sometidas-a-los-articulos-7a-7b-y-7c-de-la-ley-general-de-pesca-y-acuicultur/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2852-2026
+Fecha del acto   : 
+Materia          : res ex n2852 declara vacantes cargos que indica y abre periodo extraordinario
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2852-declara-vacantes-cargos-que-indica-y-abre-periodo-extraordinario/
+lastmod del sitio: 2026-12-04T21:03:12+00:00
+Observado (Chile): 2026-12-07 08:36:54
+SHA-256 HTML     : F374B5B27B5CA0B9C5E7FE04E068A44E8951E8C4EDE73820A3662317CDE08CD8
+SHA-256 PDF      : 1AE7A2F5D8E9F509740CD40F708D8173CECB6DB13793AAF3DF641E404C832CD7
+Archivo web      : https://web.archive.org/web/20261207113723/https://www.sernapesca.cl/normativas/res-ex-n2852-declara-vacantes-cargos-que-indica-y-abre-periodo-extraordinario/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2846-2026
+Fecha del acto   : 
+Materia          : res ex n2846 establece periodo para los efectos previstos en el articulo 14 del d s n296 de 2004 del actual ministerio de economia fomento y turismo
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2846-establece-periodo-para-los-efectos-previstos-en-el-articulo-14-del-d-s-n296-de-2004-del-actual-ministerio-de-economia-fomento-y-turismo/
+lastmod del sitio: 2026-12-04T21:00:40+00:00
+Observado (Chile): 2026-12-07 08:37:45
+SHA-256 HTML     : C8E27A075084CACE25F6CF18F7651EB1F1D915BB867B113CF9D537EC34C72BF2
+SHA-256 PDF      : 1AC34D621345EB713E9F3CFA318C94A9E3429EA6CA71A879E4926C6D9050C75B
+Archivo web      : https://web.archive.org/web/20261207113807/https://www.sernapesca.cl/normativas/res-ex-n2846-establece-periodo-para-los-efectos-previstos-en-el-articulo-14-del-d-s-n296-de-2004-del-actual-ministerio-de-economia-fomento-y-turismo/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2845-2026
+Fecha del acto   : 
+Materia          : res ex n2845 establecio distribucion historica de las fracciones artesanales de las cuotas que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2845-establecio-distribucion-historica-de-las-fracciones-artesanales-de-las-cuotas-que-indica/
+lastmod del sitio: 2026-12-04T20:58:05+00:00
+Observado (Chile): 2026-12-07 08:38:32
+SHA-256 HTML     : 768EAEE7D20149A0BFF1E8AAA980764DAB1512F4E871C1284B4978836EF941DE
+SHA-256 PDF      : E4249D66B5C744F33AD4BE817E66B4318F5638D9BF9A7034B943CCEB46E547B4
+Archivo web      : https://web.archive.org/web/20261207113901/https://www.sernapesca.cl/normativas/res-ex-n2845-establecio-distribucion-historica-de-las-fracciones-artesanales-de-las-cuotas-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2842-2026
+Fecha del acto   : 
+Materia          : res ex n2842 autorizo a orbe ambiental y legal spa para realizar pesca de investigacion
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2842-autorizo-a-orbe-ambiental-y-legal-spa-para-realizar-pesca-de-investigacion/
+lastmod del sitio: 2026-12-04T20:54:51+00:00
+Observado (Chile): 2026-12-07 08:39:19
+SHA-256 HTML     : D027B9D9EA4E29BDEF944244292C85BCCC34A7FEEA18F7F16D8DB4980BC3B0F1
+SHA-256 PDF      : AEB1B8B11A152CCD44A0120BF0E3A5E432CF9A0E6598FD1675EB630E1D94813C
+Archivo web      : https://web.archive.org/web/20261207113949/https://www.sernapesca.cl/normativas/res-ex-n2842-autorizo-a-orbe-ambiental-y-legal-spa-para-realizar-pesca-de-investigacion/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-657
+Fecha del acto   : 
+Materia          : res ex ne 2026 657 autoriza a orbe ambiental legal spa para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-657-autoriza-a-orbe-ambiental-legal-spa-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:52:02+00:00
+Observado (Chile): 2026-12-07 08:40:09
+SHA-256 HTML     : 06502E21222D4B5500117AD3141B29F737D76082B339D79543DCD704456787BD
+SHA-256 PDF      : E807E9FFAD5179EE35DA6FD14C7643CD15044B76B511BA76DAF323173D84364F
+Archivo web      : https://web.archive.org/web/20261207114042/https://www.sernapesca.cl/normativas/res-ex-ne-2026-657-autoriza-a-orbe-ambiental-legal-spa-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-656
+Fecha del acto   : 
+Materia          : res ex ne 2026 656 autoriza a carlos anselmo munoz sepulveda para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-656-autoriza-a-carlos-anselmo-munoz-sepulveda-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:49:56+00:00
+Observado (Chile): 2026-12-07 08:41:06
+SHA-256 HTML     : F39A9E5C0041835D52C6A70A3752B0BD42F9F4A459B0FB1B45C37DC66F36EFAC
+SHA-256 PDF      : 745263A37145247C7B8E2745F1BB533BFB9EFB9E4300436D0F0EAD146692CA2F
+Archivo web      : https://web.archive.org/web/20261207114126/https://www.sernapesca.cl/normativas/res-ex-ne-2026-656-autoriza-a-carlos-anselmo-munoz-sepulveda-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-655
+Fecha del acto   : 
+Materia          : res ex ne 2026 655 autoriza a ingenieria y gestion ambiental faro verde ltda para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-655-autoriza-a-ingenieria-y-gestion-ambiental-faro-verde-ltda-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:46:50+00:00
+Observado (Chile): 2026-12-07 08:41:45
+SHA-256 HTML     : F94A397DA269ABF96FEB8CC74D8508534B6D08FBAF90F3385C143B11BA294DA1
+SHA-256 PDF      : 6A1424A2F3233DB53B83CA5D155F70A06B0A993265608C13779DC548C9F6B06F
+Archivo web      : https://web.archive.org/web/20261207114202/https://www.sernapesca.cl/normativas/res-ex-ne-2026-655-autoriza-a-ingenieria-y-gestion-ambiental-faro-verde-ltda-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-654
+Fecha del acto   : 
+Materia          : res ex ne 2026 654 autoriza a universidad de concepcion para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-654-autoriza-a-universidad-de-concepcion-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:44:28+00:00
+Observado (Chile): 2026-12-07 08:42:21
+SHA-256 HTML     : 35BCA5DA4A71A232A449E1644115709D8CB60A1D8D9233850E19ED8D00885C47
+SHA-256 PDF      : 9C0D11EFAF26D678F576314D5A869164E4F1C8A7D8A5A45B31F157F16781D45C
+Archivo web      : https://web.archive.org/web/20261207114240/https://www.sernapesca.cl/normativas/res-ex-ne-2026-654-autoriza-a-universidad-de-concepcion-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-653
+Fecha del acto   : 
+Materia          : res ex ne 2026 653 autoriza a universidad de concepcion para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-653-autoriza-a-universidad-de-concepcion-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:42:27+00:00
+Observado (Chile): 2026-12-07 08:42:58
+SHA-256 HTML     : 65A2991AF3DF8E88F8E43205E6FCA508B2E7A75FA776B3BA54E89AC6822D2959
+SHA-256 PDF      : 83AA5480042F16932C7DD1CC58A00E6604CDD697FCFA4086D720E81CD299FDEC
+Archivo web      : https://web.archive.org/web/20261207114317/https://www.sernapesca.cl/normativas/res-ex-ne-2026-653-autoriza-a-universidad-de-concepcion-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-652
+Fecha del acto   : 
+Materia          : res ex ne 2026 652 autoriza a termogestion spa para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-652-autoriza-a-termogestion-spa-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:40:28+00:00
+Observado (Chile): 2026-12-07 08:43:35
+SHA-256 HTML     : 7366402692D513B5232D11388767682230B3EF1DF0B0504D4CB05E58CC66A8F8
+SHA-256 PDF      : DC1340DBE4EA71700E2AE4210D763B4E9E8F159275AC0852A9046BB506946911
+Archivo web      : https://web.archive.org/web/20261207114352/https://www.sernapesca.cl/normativas/res-ex-ne-2026-652-autoriza-a-termogestion-spa-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : otro 
+Fecha del acto   : 
+Materia          : res ex e 2026 651 autoriza a marcelo campos benvenuto para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-e-2026-651-autoriza-a-marcelo-campos-benvenuto-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:37:11+00:00
+Observado (Chile): 2026-12-07 08:44:11
+SHA-256 HTML     : 8E11FAE8A65A224CB23B96FC1452D9C4C304510986C0D5C2BAD85F000D8E6DD6
+SHA-256 PDF      : CDD65CD5EE7A05E1A9224E682B28660295B60E90E2B03F9DC04AF57ED08DDB4F
+Archivo web      : https://web.archive.org/web/20261207114441/https://www.sernapesca.cl/normativas/res-ex-e-2026-651-autoriza-a-marcelo-campos-benvenuto-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-650
+Fecha del acto   : 
+Materia          : res ex ne 2026 650 autoriza a daniela nunez rivera para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-650-autoriza-a-daniela-nunez-rivera-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:31:53+00:00
+Observado (Chile): 2026-12-07 08:45:01
+SHA-256 HTML     : 19C3A27CC85D4845A722AD898272A5BB5DEE61E1A549060E7E73313AADA92B14
+SHA-256 PDF      : EB21C21CB51785DFF756F5860128755B409524CCB3EA8C6EDD92714EFCFC06DA
+Archivo web      : https://web.archive.org/web/20261207114550/https://www.sernapesca.cl/normativas/res-ex-ne-2026-650-autoriza-a-daniela-nunez-rivera-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-649
+Fecha del acto   : 
+Materia          : res ex ne 2026 649 autoriza a centro de ecologia aplicada s a para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-649-autoriza-a-centro-de-ecologia-aplicada-s-a-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:29:11+00:00
+Observado (Chile): 2026-12-07 08:46:10
+SHA-256 HTML     : DFB3FD9B15C1EF1B5C6D77A77F021C5B0971B40B9B30545163A6E5C3A874FA3F
+SHA-256 PDF      : 770D502EAD4A4DA11DFF5AF7A728485DD4065D03BEAE810FFED4E6729F02C1BF
+Archivo web      : https://web.archive.org/web/20261207114644/https://www.sernapesca.cl/normativas/res-ex-ne-2026-649-autoriza-a-centro-de-ecologia-aplicada-s-a-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-648
+Fecha del acto   : 
+Materia          : res ex ne 2026 648 autoriza a centro de ecologia aplicada s a para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-648-autoriza-a-centro-de-ecologia-aplicada-s-a-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:27:29+00:00
+Observado (Chile): 2026-12-07 08:47:07
+SHA-256 HTML     : D0BBB58A7843BF03BA1702E351B048B4AC62962960E4BAF4DA022AEB5799AB85
+SHA-256 PDF      : 49A2F719639BD9C10CBDCAC0160C3C79FFEFE297F6BCF2325BED458EBA9D0237
+Archivo web      : https://web.archive.org/web/20261207114756/https://www.sernapesca.cl/normativas/res-ex-ne-2026-648-autoriza-a-centro-de-ecologia-aplicada-s-a-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2831-2026
+Fecha del acto   : 
+Materia          : res ex n2831 modifica resolucion que fijo densidad de cultivo para las concesiones de acuicultura de titularidad de salmones de chile y productora s a salmoconcesiones s a y salmoconcesio
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2831-modifica-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-salmones-de-chile-y-productora-s-a-salmoconcesiones-s-a-y-salmoconcesio/
+lastmod del sitio: 2026-12-04T20:25:07+00:00
+Observado (Chile): 2026-12-07 08:48:14
+SHA-256 HTML     : 5EA7852F43E72337FB95EB9000E45CD9DE27260E9AAC8ADCC7F5B8FE918A06D2
+SHA-256 PDF      : A164E9B0489A584D6AA89DFA53D9BB4A13CAE856EA1545EEF0DC2324DE6E1246
+Archivo web      : https://web.archive.org/web/20261207114835/https://www.sernapesca.cl/normativas/res-ex-n2831-modifica-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-salmones-de-chile-y-productora-s-a-salmoconcesiones-s-a-y-salmoconcesio/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2830-2026
+Fecha del acto   : 
+Materia          : res ex n2830 modifica la resolucion que fijo densidad de cultivo para las concesiones de acuicultura de titularidad de camanchaca s a salmones camanchaca s a fiordo blanco s a y fiordo
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2830-modifica-la-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-camanchaca-s-a-salmones-camanchaca-s-a-fiordo-blanco-s-a-y-fiordo/
+lastmod del sitio: 2026-12-04T20:22:09+00:00
+Observado (Chile): 2026-12-07 08:48:55
+SHA-256 HTML     : 46DE2B3C264208C2224BF61437F535AA99C7F535C19AA4FD493FFB37C8BFD767
+SHA-256 PDF      : 2CEB03A3EA667ED02E7A260F077A7E8C7AB082A5825BC48DBDB2F89ABFF22B98
+Archivo web      : https://web.archive.org/web/20261207114919/https://www.sernapesca.cl/normativas/res-ex-n2830-modifica-la-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-camanchaca-s-a-salmones-camanchaca-s-a-fiordo-blanco-s-a-y-fiordo/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2819-2026
+Fecha del acto   : 
+Materia          : res ex n2819 autoriza a gestiona consultores spa para realizar pesca de investigacion
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2819-autoriza-a-gestiona-consultores-spa-para-realizar-pesca-de-investigacion/
+lastmod del sitio: 2026-12-04T20:17:31+00:00
+Observado (Chile): 2026-12-07 08:49:44
+SHA-256 HTML     : AD72C1DF01C793E29E41F302990279124375F88D93E396189C4E55FA34FF956F
+SHA-256 PDF      : 164597150BC848EE7F9F401BEE1E8735011FA3D0232901ACE93B9D4DECB86E0E
+Archivo web      : https://web.archive.org/web/20261207115118/https://www.sernapesca.cl/normativas/res-ex-n2819-autoriza-a-gestiona-consultores-spa-para-realizar-pesca-de-investigacion/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2747-2026
+Fecha del acto   : 
+Materia          : res ex n2747 autorizo a pontificia universidad catolica de valparaiso para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2747-autorizo-a-pontificia-universidad-catolica-de-valparaiso-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:13:21+00:00
+Observado (Chile): 2026-12-07 08:51:42
+SHA-256 HTML     : DCAAC72CEFA30AE38DB27B8C0F6E10215BD2E755239885E01B5590A1647D0D5A
+SHA-256 PDF      : 8C179FB39164103B4AB64B917C4B827292510B00B5AEA390B21D5DA96A84E79D
+Archivo web      : https://web.archive.org/web/20261207115203/https://www.sernapesca.cl/normativas/res-ex-n2747-autorizo-a-pontificia-universidad-catolica-de-valparaiso-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2788-2026
+Fecha del acto   : 
+Materia          : res ex n2788 rechaza recurso de reposicion y deja sin efecto resoluciones que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2788-rechaza-recurso-de-reposicion-y-deja-sin-efecto-resoluciones-que-indica/
+lastmod del sitio: 2026-12-04T20:11:16+00:00
+Observado (Chile): 2026-12-07 08:52:22
+SHA-256 HTML     : D20DD247948BB9B34A0D4376C1A0BAF37426ACC88F8F85F1E79A259B03038895
+SHA-256 PDF      : 75CE34AF8CFB3FBB36C28F58BFB2D74193713C3F600EBF57B08425DD98AE1D14
+Archivo web      : https://web.archive.org/web/20261207115243/https://www.sernapesca.cl/normativas/res-ex-n2788-rechaza-recurso-de-reposicion-y-deja-sin-efecto-resoluciones-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-642
+Fecha del acto   : 
+Materia          : res ex ne 2026 642 autoriza a ong de desarrollo costa humboldt para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-642-autoriza-a-ong-de-desarrollo-costa-humboldt-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:09:51+00:00
+Observado (Chile): 2026-12-07 08:53:07
+SHA-256 HTML     : 496ED67809D9D2B6A9E05B9ABF2C977C9FB273C487EB9E7B368992E401CC9D56
+SHA-256 PDF      : 5760E3FBADB23A5AB02854A4D2C8EE2BB5C510DDCBF1B9A79B7E8DB3C6576670
+Archivo web      : https://web.archive.org/web/20261207115339/https://www.sernapesca.cl/normativas/res-ex-ne-2026-642-autoriza-a-ong-de-desarrollo-costa-humboldt-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-641
+Fecha del acto   : 
+Materia          : res ex ne 2026 641 autoriza a ignacio acosta bravo para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-641-autoriza-a-ignacio-acosta-bravo-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:06:29+00:00
+Observado (Chile): 2026-12-07 08:54:00
+SHA-256 HTML     : 910835CCD94467242C87D2D1AD29834AA13A69B9AE9C9920BA31B29E37F26EFE
+SHA-256 PDF      : 7265F05B06A01CA4E5548CCEC780A77192912E368E2BF4F2708083EDDE7DE501
+Archivo web      : https://web.archive.org/web/20261207115427/https://www.sernapesca.cl/normativas/res-ex-ne-2026-641-autoriza-a-ignacio-acosta-bravo-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-640
+Fecha del acto   : 
+Materia          : res ex ne 2026 640 autoriza a comercializadora y laboratorio ecogestion ambiental limitada para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-640-autoriza-a-comercializadora-y-laboratorio-ecogestion-ambiental-limitada-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:04:57+00:00
+Observado (Chile): 2026-12-07 08:54:46
+SHA-256 HTML     : 3244A0AE36FACC9BEA85E10B2F9DEA5F575814E324DB2C9FD01B4790FBA5D513
+SHA-256 PDF      : 0ECF0F1EF0D8FCFB6C99A20153838DD52BC203EB929F48F0EFBEB2985A802148
+Archivo web      : https://web.archive.org/web/20261207115506/https://www.sernapesca.cl/normativas/res-ex-ne-2026-640-autoriza-a-comercializadora-y-laboratorio-ecogestion-ambiental-limitada-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-639
+Fecha del acto   : 
+Materia          : res ex ne 2026 639 autoriza a limnotec spa para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-639-autoriza-a-limnotec-spa-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:01:28+00:00
+Observado (Chile): 2026-12-07 08:55:26
+SHA-256 HTML     : 170AB9E88C8E532F4483AFB77759B943DFA49D242EEB3DB907EE5957202D9B20
+SHA-256 PDF      : C8843F6DD0FA0346BD182407448088DAE02266D271862F70CFCE57A53F14F186
+Archivo web      : https://web.archive.org/web/20261207115546/https://www.sernapesca.cl/normativas/res-ex-ne-2026-639-autoriza-a-limnotec-spa-para-realizar-pesca-de-investigacion-que-indica/
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): C0D3B4D40D4400E16FC3547C74FAD3DD59053E4A3FCFD6AB2B7C14BE35B0F5AE

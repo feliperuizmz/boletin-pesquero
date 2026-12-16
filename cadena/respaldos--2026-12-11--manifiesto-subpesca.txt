@@ -1,0 +1,34 @@
+﻿MANIFIESTO DE OBSERVACION - Subpesca (textos integros)
+Fecha de corrida (Chile): 2026-12-11 17:13:18
+Fuente: https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 50B7C4AADDCF4E6E35916CA86C7355EEDDDCF5BE467140CA1942945BC4E51AA9
+Actos observados por primera vez: 3
+
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2941-2026
+Publicado en web   : 11-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-11 17:13:20
+Materia            : Res. Ex. N° 2941-2026 Autoriza Armadores Artesanales de la Región del Biobío Para Capturar Cuota de Jurel Transferida de Acuerdo con la Regulación de la Organización Regional de Pesca del Pacífico Sur (OROP-PS). (Publicado en Página Web 11-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131817_documento.pdf?ts=1796989325
+SHA-256 PDF        : C485B4BC714E1A7B2F282E14D6DFCF7B29386D0C09A60872B4C0D58448E18BE2
+Archivo web        : https://web.archive.org/web/20261211201327/https://www.subpesca.cl/portal/615/articles-131817_documento.pdf?ts=1796989325
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2932-2026
+Publicado en web   : 11-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-11 17:13:37
+Materia            : Res. Ex. N° 2932-2026 Autoriza a Triplenine Lota SpA Para Continuar Desarrollando Actividades Pesqueras Extractivas que Indica. (Publicado en Página Web 11-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131830_documento.pdf?ts=1797001579
+SHA-256 PDF        : 4A7B840132E8634B6867C2F17AB2C847D9F43F7BD9FBE6589936B01608D34F3D
+Archivo web        : https://web.archive.org/web/20261211201339/https://www.subpesca.cl/portal/615/articles-131830_documento.pdf?ts=1797001579
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2970-2026
+Publicado en web   : 11-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-11 17:13:49
+Materia            : Res. Ex. N° 2970-2026 Modifica Res. Ex. N° 2846-2026 Establece Período para los Efectos Previstos en el Artículo 14 del D.S. N° 296 de 2004. (Publicado en Página Web 11-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131835_documento.pdf?ts=1797011452
+SHA-256 PDF        : FCBE2E63944E4744C9171D8BE71EC5FE7F0022E5FD216930E43F538D9E02689E
+Archivo web        : https://web.archive.org/web/20261211201351/https://www.subpesca.cl/portal/615/articles-131835_documento.pdf?ts=1797011452
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 13D794E321E1E66BA85FAFCFCB923947CDA5087F0E3D23058ED7D7D1BAAEC512

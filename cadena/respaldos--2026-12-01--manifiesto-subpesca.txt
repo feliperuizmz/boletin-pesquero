@@ -1,0 +1,34 @@
+﻿MANIFIESTO DE OBSERVACION - Subpesca (textos integros)
+Fecha de corrida (Chile): 2026-12-01 17:02:02
+Fuente: https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: C8AB2B3D2F35E38644482CE76B1770A3BD731CF39D087849FF88B29FD6F23478
+Actos observados por primera vez: 3
+
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2554-2026
+Publicado en web   : 03-11-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-01 17:02:10
+Materia            : Res. Ex. N° 2554-2026 Autoriza a Foodcorp Chile S.A. y Armadores Artesanales de la Región del Biobío para Capturar Cuota de Jurel Transferida de Acuerdo con la Regulación de la Organización Regional de Pesca del Pacífico Sur (OROP-PS). (Publicado en Página Web 03-11-2026) (F.D.O. 03-11-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131700_documento.pdf?ts=1796127791
+SHA-256 PDF        : B78C6F5E80FFE56F98A2A0B463B890D4053F8BBF9A9033F05C4DEC9D0F874D6E
+Archivo web        : https://web.archive.org/web/20261201200216/https://www.subpesca.cl/portal/615/articles-131700_documento.pdf?ts=1796127791
+----------------------------------------
+Tipo/Numero        : Res. Ex. 
+Publicado en web   : 01-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-01 17:02:24
+Materia            : RESOLUCIÓN EXENTA Nº: DN - 03456/2026 Establece Procedimiento Para la Inscripción de la Pesquería de Pequeña Escala Pelillo en la Región del Biobío en el Registro Pesquero Artesanal. (Publicado en Página Web 01-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131708_documento.pdf?ts=1796139127
+SHA-256 PDF        : 14A66850A2C70AACB7A17BF5AE5F64C945DA186C988A4289531B886BA4B7BD30
+Archivo web        : https://web.archive.org/web/20261201200226/https://www.subpesca.cl/portal/615/articles-131708_documento.pdf?ts=1796139127
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2863-2026
+Publicado en web   : 01-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-01 17:02:33
+Materia            : Res. Ex. N° 2863-2026 Establece Nómina de Especies Objetivo y de Fauna Acompañante y de Pesca Incidental Sometidas a los Artículos 7°A , 7°B y 7°C, de la Ley General de Pesca y Acuicultura para Pesquerías de Merluza del Sur y Congrio Dorado, Año 2026. (Publicado en Página Web 01-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131711_documento.pdf?ts=1796149194
+SHA-256 PDF        : F5A242931ABDE71BC86A8CA966FE11657A7DADC78384E01888BD1F96172DFF99
+Archivo web        : https://web.archive.org/web/20261201200236/https://www.subpesca.cl/portal/615/articles-131711_documento.pdf?ts=1796149194
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 37C5E318DB2803063FDCF68E0EFA342787978E9A7FF1C500AC8F9728FE97E92A

@@ -1,5 +1,534 @@
 [
   {
+    "id": "RES-2026-2960",
+    "rotulo": "Res. Ex. N° 2960",
+    "titulo": "Modifica los puntos biológicos de referencia de las pesquerías con licencias transables: fija los PBR del jurel de Arica y Parinacota a Los Lagos para 2026",
+    "tituloOficial": "Modifica los puntos biológicos de referencia de las pesquerías con licencias transables: fija los PBR del jurel de Arica y Parinacota a Los Lagos para 2026",
+    "titularAuto": false,
+    "tema": "Conservación y medidas de administración",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Modifíquese la Resolución Exenta N° 291 de 2015, y sus modificaciones, todas de esta Subsecretaría, que estableció los puntos biológicos de referencia (PBR) para las pesquerías administradas con licencias transables de pesca, de…",
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": null,
+    "subpesca": null,
+    "sernapesca": "14-12-2026",
+    "urlSubpesca": null,
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2960-establecio-los-puntos-biologicos-de-referencia-pbr-para-pesquerias-administradas-con-licencias-transables-de-pesca/",
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Subpesca",
+      "nota": "Publicado en el sitio de Sernapesca el 14-12-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-15 08:25:56",
+    "primeraObservacion": "2026-12-15 08:25:56",
+    "observaciones": 1
+  },
+  {
+    "id": "RES-2026-2970",
+    "rotulo": "Res. Ex. N° 2970-2026",
+    "titulo": "Extiende hasta el 22 de diciembre de 2026 el período del artículo 14 del D.S. 296 de 2004, fijado por la Res. Ex. 2846-2026",
+    "tituloOficial": "Extiende hasta el 22 de diciembre de 2026 el período del artículo 14 del D.S. 296 de 2004, fijado por la Res. Ex. 2846-2026",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Modifícase el resuelvo 1° de la Resolución Exenta N° 2.846 de 2026, de esta Subsecretaría, que establece período para los efectos previstos en el artículo 14 del D.S. N ° 296 de 2004, del actual Ministerio de Economía , Fomento y Turismo…",
+    "resumenAuto": true,
+    "primigenia": {
+      "id": "DS-2004-296",
+      "rotulo": "D.S. N° 296/2004",
+      "cita": "D.S. 296 de 2004",
+      "origen": "titulo"
+    },
+    "situacion": null,
+    "dictacion": "11-12-2026",
+    "subpesca": "11-12-2026",
+    "sernapesca": "14-12-2026",
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131835_documento.pdf?ts=1797011452",
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2970-modifica-resolucion-exenta-n2846-de-2026-de-esta-subsecretaria-que-establece-periodo-para-los-efectos-previstos-en-el-articulo-14-del-d-s-n296-de-2004-del-actual/",
+    "do": {
+      "fecha": "2026-12-16",
+      "cve": "2919206",
+      "pdf": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/16/44625/01/2919206.pdf",
+      "titulo": "Extracto de resolución exenta número 2.970, de 2026.- Modifica resolución N° 2.846 exenta, de 2026, que establece periodo para los efectos previstos en el artículo 14 del decreto N° 296 de 2004",
+      "rotulo": "Extracto en el Diario Oficial",
+      "textoIntegroDO": false
+    },
+    "estado": {
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "14-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-15 08:24:35",
+    "primeraObservacion": "2026-12-11 17:13:49",
+    "observaciones": 2
+  },
+  {
+    "id": "DS-2026-70",
+    "rotulo": "D.S. N° 70-2026",
+    "titulo": "Oficializa la nominación de los miembros titulares y suplentes del Consejo Zonal de Pesca de las regiones de Atacama y Coquimbo",
+    "tituloOficial": "Oficializa la nominación de los miembros titulares y suplentes del Consejo Zonal de Pesca de las regiones de Atacama y Coquimbo",
+    "titularAuto": false,
+    "tema": "Institucionalidad y procedimiento",
+    "organo": "Ministerio de Economía, Fomento y Turismo",
+    "relevancia": "destacado",
+    "resumen": null,
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": null,
+    "subpesca": null,
+    "sernapesca": "11-12-2026",
+    "urlSubpesca": null,
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/dto-sup-n70-oficializa-nominacion-de-miembros-titulares-y-suplentes-del-consejo-zonal-de-pesca-de-las-regiones-de-atacama-y-coquimbo/",
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Subpesca",
+      "nota": "Publicado en el sitio de Sernapesca el 11-12-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-11 17:07:57",
+    "primeraObservacion": "2026-12-11 17:07:57",
+    "observaciones": 1
+  },
+  {
+    "id": "RES-2026-2928",
+    "rotulo": "Res. Ex. N° 2928-2026",
+    "titulo": "Modifica el mecanismo excepcional de distribución de la cuota regional de uso común de Los Ríos, Ley 21.752: reparto en partes iguales entre los armadores del RAE con operación acreditada en 2024 o 2025",
+    "tituloOficial": "Modifica el mecanismo excepcional de distribución de la cuota regional de uso común de Los Ríos, Ley 21.752: reparto en partes iguales entre los armadores del RAE con operación acreditada en 2024 o 2025",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Modifícase el resuelvo 1° de la Resolución Exenta N° 577, de 2026, de esta Subsecretaría, que complementó la Resolución Exenta N° 157, del mismo año, en el siguiente sentido: a) Reemplázase el párrafo que comienza con la expresión “…",
+    "resumenAuto": true,
+    "primigenia": {
+      "id": "RES-2026-577",
+      "rotulo": "Res. Ex. N° 577/2026",
+      "cita": "Resolución Exenta N° 577, de 2026",
+      "origen": "resolutivo",
+      "titulo": "Establecio las reglas de utilización del aumento regional de la fracción artesanal del recurso que indica",
+      "enlace": "https://www.sernapesca.cl/normativas/res-ex-n-577-04-03-2026-establecio-las-reglas-de-utilizacion-del-aumento-regional-de-la-fraccion-artesanal-del-recurso-que-indica/",
+      "fuente": "sernapesca.cl"
+    },
+    "situacion": null,
+    "dictacion": "09-12-2026",
+    "subpesca": "10-12-2026",
+    "sernapesca": "14-12-2026",
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131797_documento.pdf?ts=1796902931",
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2928-establecio-reglas-de-utilizacion-de-aumento-regional-de-la-fraccion-artesanal-de-los-recursos-que-indica/",
+    "do": null,
+    "estado": {
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "14-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-15 08:26:35",
+    "primeraObservacion": "2026-12-10 17:01:51",
+    "observaciones": 2
+  },
+  {
+    "id": "RES-2026-2917",
+    "rotulo": "Res. Ex. N° 2917-2026",
+    "titulo": "Modifica la distribución histórica de la fracción artesanal de anchoveta y sardina común en la Región del Maule, año 2026: reemplaza la tabla de anchoveta",
+    "tituloOficial": "Modifica la distribución histórica de la fracción artesanal de anchoveta y sardina común en la Región del Maule, año 2026: reemplaza la tabla de anchoveta",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Modifícase el resuelvo 1° de la Resolución Exenta N° 3.037 , de 2025 , de esta Subsecretaría, que estableció la distribución histórica de la fracción artesanal de la cuota global de captura de Anchoveta Engraulis ringens y Sardina común…",
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "07-12-2026",
+    "subpesca": "07-12-2026",
+    "sernapesca": "11-12-2026",
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131772_documento.pdf?ts=1796668120",
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2917-establecio-distribucion-historica-de-la-fraccion-artesanal-de-la-cuota-global-de-captura-de-recursos-que-indica/",
+    "do": null,
+    "estado": {
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "11-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-11 17:06:05",
+    "primeraObservacion": "2026-12-07 17:02:19",
+    "observaciones": 2
+  },
+  {
+    "id": "RES-2026-2916",
+    "rotulo": "Res. Ex. N° 2916-2026",
+    "titulo": "Modifica la distribución histórica de la fracción artesanal de anchoveta, sardina común y jurel en la Región de Valparaíso, año 2026: reemplaza la tabla de anchoveta",
+    "tituloOficial": "Modifica la distribución histórica de la fracción artesanal de anchoveta, sardina común y jurel en la Región de Valparaíso, año 2026: reemplaza la tabla de anchoveta",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Modifícase el resuelvo 1° de la Resolución Exenta N° 3.036 de 2025, de esta Subsecretaría, y sus modificaciones, q ue estableció la distribución histórica de la fracción artesanal de la cuota global de captura de Anchoveta Engraulis…",
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "07-12-2026",
+    "subpesca": "07-12-2026",
+    "sernapesca": "11-12-2026",
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131771_documento.pdf?ts=1796667999",
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2916-establecio-distribucion-historica-de-la-fraccion-artesanal-de-la-cuota-global-de-captura-de-recursos-que-indica/",
+    "do": null,
+    "estado": {
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "11-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-11 17:04:43",
+    "primeraObservacion": "2026-12-07 17:02:06",
+    "observaciones": 2
+  },
+  {
+    "id": "RES-2026-2900",
+    "rotulo": "Res. Ex. N° 2900-2026",
+    "titulo": "Complementa las reglas de utilización del aumento regional de la fracción artesanal de anchoveta y sardina común, Ley 21.752, de Valparaíso a Los Lagos: reemplaza las tablas de distribución regional",
+    "tituloOficial": "Complementa las reglas de utilización del aumento regional de la fracción artesanal de anchoveta y sardina común, Ley 21.752, de Valparaíso a Los Lagos: reemplaza las tablas de distribución regional",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Modifíquese la Resolución Exenta Nº 157, modificada mediante Resoluciones Exentas N° 577, N° 636, N°874 y N° 1204, todas de 2026, de esta Subsecretaría, que estableció las reglas de utilización del aumento regional de la fracción…",
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "07-12-2026",
+    "subpesca": "07-12-2026",
+    "sernapesca": "11-12-2026",
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131767_documento.pdf?ts=1796652460",
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2900-establecio-distribucion-historica-de-la-fraccion-artesanal-de-la-cuota-global-de-captura-de-recursos-que-indica/",
+    "do": null,
+    "estado": {
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "11-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-11 17:01:59",
+    "primeraObservacion": "2026-12-07 17:01:14",
+    "observaciones": 2
+  },
+  {
+    "id": "RES-2026-2899",
+    "rotulo": "Res. Ex. N° 2899-2026",
+    "titulo": "Modifica la distribución histórica de la fracción artesanal de anchoveta, sardina común y jurel en la Región de Los Lagos, año 2026: reemplaza la tabla de anchoveta",
+    "tituloOficial": "Modifica la distribución histórica de la fracción artesanal de anchoveta, sardina común y jurel en la Región de Los Lagos, año 2026: reemplaza la tabla de anchoveta",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Modifícase el resuelvo 1° de la Resolución Exenta N° 3.000 de 2025, de esta Subsecretaría, y sus modificaciones , que estableció la distribución histórica de la fracción artesanal de la cuota global de captura de Anchoveta ( Engraulis…",
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "07-12-2026",
+    "subpesca": "07-12-2026",
+    "sernapesca": "11-12-2026",
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131766_documento.pdf?ts=1796650528",
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2899-establecio-distribucion-historica-de-las-fracciones-artesanales-de-la-cuota-global-de-captura-de-recursos-que-indica/",
+    "do": null,
+    "estado": {
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "11-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-11 17:00:59",
+    "primeraObservacion": "2026-12-07 17:01:00",
+    "observaciones": 2
+  },
+  {
+    "id": "RES-2026-2898",
+    "rotulo": "Res. Ex. N° 2898-2026",
+    "titulo": "Modifica la distribución histórica de la fracción artesanal de anchoveta y sardina común en la Región de Los Ríos, año 2026: reemplaza la tabla de anchoveta",
+    "tituloOficial": "Modifica la distribución histórica de la fracción artesanal de anchoveta y sardina común en la Región de Los Ríos, año 2026: reemplaza la tabla de anchoveta",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Modifícase el resuelvo 1° de la Resolución Exenta N° 3.025, de 2025 , de esta Subsecretaría, que estableció la distribución histórica de la fracción artesanal de la cuota global de captura de anchoveta ( Engraulis ringens ) y sardina común…",
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "07-12-2026",
+    "subpesca": "07-12-2026",
+    "sernapesca": "14-12-2026",
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131765_documento.pdf?ts=1796650369",
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2898-establecio-la-distribucion-historica-de-la-fraccion-artesanal-de-la-cuota-global-de-captura-del-recurso-que-indica/",
+    "do": null,
+    "estado": {
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "14-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-15 08:27:24",
+    "primeraObservacion": "2026-12-07 17:00:46",
+    "observaciones": 2
+  },
+  {
+    "id": "DS-2026-89",
+    "rotulo": "D.S. N° 89-2026",
+    "titulo": "Acepta renuncias de integrantes del Consejo Zonal de Pesca de Aysén y oficializa la nominación definitiva de los nuevos miembros",
+    "tituloOficial": "Acepta renuncias de integrantes del Consejo Zonal de Pesca de Aysén y oficializa la nominación definitiva de los nuevos miembros",
+    "titularAuto": false,
+    "tema": "Institucionalidad y procedimiento",
+    "organo": "Ministerio de Economía, Fomento y Turismo",
+    "relevancia": "destacado",
+    "resumen": null,
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": null,
+    "subpesca": null,
+    "sernapesca": "04-12-2026",
+    "urlSubpesca": null,
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/dto-sup-n89-acepta-renuncias-presentadas-por-los-integrantes-del-consejo-zonal-de-pesca-de-la-region-de-aysen-del-general-carlos-ibanez-del-campo-y-oficializa-nominacion-definitiva-de-los-nu/",
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Subpesca",
+      "nota": "Publicado en el sitio de Sernapesca el 04-12-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-07 08:34:21",
+    "primeraObservacion": "2026-12-07 08:34:21",
+    "observaciones": 1
+  },
+  {
+    "id": "RES-2026-2725",
+    "rotulo": "Res. Ex. N° DN-2725/2026",
+    "titulo": "Informa la pesquería de merluza de cola, de Valparaíso a Magallanes, como pesquería a subastar conforme al artículo tercero transitorio de la Ley 20.657",
+    "tituloOficial": "Informa la pesquería de merluza de cola, de Valparaíso a Magallanes, como pesquería a subastar conforme al artículo tercero transitorio de la Ley 20.657",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": "Servicio Nacional de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": "Infórmese la pesquería sujeta a régimen de plena explotación, administrada con cuota global de captura, en virtud de lo informado mediante Memorándum (D.D.P.) N° 812 de 2026, citado en Visto y lo dispuesto en el artículo tercero…",
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": null,
+    "subpesca": null,
+    "sernapesca": "04-12-2026",
+    "urlSubpesca": null,
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2725-informa-pesqueria-a-subastar-de-conformidad-con-el-articulo-tercero-transitorio-de-la-ley-n20657/",
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Subpesca",
+      "nota": "Publicado en el sitio de Sernapesca el 04-12-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-04 17:12:18",
+    "primeraObservacion": "2026-12-04 17:12:18",
+    "observaciones": 1
+  },
+  {
+    "id": "DEC-2026-230",
+    "rotulo": "Dec. Ex. N° 202600230",
+    "titulo": "Suspende el inicio de la veda biológica de los recursos raya volantín (Zearaja chilensis) y raya espinosa (Dipturus trachyderma)",
+    "tituloOficial": "Suspende Inicio de Veda Biológica de Raya Volantín y Raya Espinosa en Área y Periodo Que Indica",
+    "titularAuto": true,
+    "tema": "Conservación y medidas de administración",
+    "organo": "Ministerio de Economía, Fomento y Turismo",
+    "relevancia": "destacado",
+    "resumen": "Suspéndase el inicio de la veda biológica de los recursos raya volantín (Zearaja chilensis) y raya espinosa (Dipturus trachyderma), establecida en el artículo 1°. - del decreto exento 239, modificado mediante decretos exentos N° 1108, N°…",
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "03-12-2026",
+    "subpesca": "04-12-2026",
+    "sernapesca": "04-12-2026",
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131748_documento.pdf?ts=1796395136",
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/dto-ex-n202600230-suspende-inicio-de-veda-biologica-de-raya-volantin-y-raya-espinosa-en-area-y-periodo-que-indica/",
+    "do": null,
+    "estado": {
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "04-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-07 08:30:47",
+    "primeraObservacion": "2026-12-04 13:06:30",
+    "observaciones": 2
+  },
+  {
+    "id": "RES-2026-3040",
+    "rotulo": "Res. Ex. N° DN-3040/2026",
+    "titulo": "Modifica en virtud de lo considerativo del presente acto: modificación de Descansos ACS Periodo Original Periodo Modificado 6 Agosto - Octubre 2027 Junio - Agosto 2027 6…",
+    "tituloOficial": "Modifica descanso sanitario acs 6",
+    "titularAuto": true,
+    "tema": "Acuicultura",
+    "organo": "Servicio Nacional de Pesca y Acuicultura",
+    "relevancia": "rutinario",
+    "resumen": "Modifícase , en virtud de lo considerativo del presente acto, el período de descanso sanitario coordinado, para la Agrupación de Concesiones de Salmónidos N° 6, conforme lo siguiente: Modificación de Descansos ACS Periodo Original Periodo…",
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": null,
+    "subpesca": null,
+    "sernapesca": "03-12-2026",
+    "urlSubpesca": null,
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-3040-2026-modifica-descanso-sanitario-acs-6/",
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Subpesca",
+      "nota": "Publicado en el sitio de Sernapesca el 03-12-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+    },
+    "ediciones": [],
+    "ultimaObservacion": "2026-12-04 12:55:51",
+    "primeraObservacion": "2026-12-04 12:55:51",
+    "observaciones": 1
+  },
+  {
+    "id": "RES-2026-2869",
+    "rotulo": "Res. Ex. N° 2869-2026",
+    "titulo": "Modifica Res. Ex. 2964-2025 Establece Distribución Cuota de los Recursos Huiro Negro, Huiro Palo y Huiro Flotador, en la Región de Atacama, para la Temporada Extractiva y de Recolección, Año 2026",
+    "tituloOficial": "Modifica Res. Ex. 2964-2025 Establece Distribución Cuota de los Recursos Huiro Negro, Huiro Palo y Huiro Flotador, en la Región de Atacama, para la Temporada Extractiva y de Recolección, Año 2026",
+    "titularAuto": false,
+    "tema": "Acceso al recurso y distribución de cuotas",
+    "organo": null,
+    "relevancia": "destacado",
+    "resumen": null,
+    "resumenAuto": true,
+    "primigenia": {
+      "id": "RES-2025-2964",
+      "rotulo": "Res. Ex. N° 2964/2025",
+      "cita": "Res. Ex. 2964-2025",
+      "origen": "titulo",
+      "titulo": "Establece distribución cuota de los recursos Huiro Negro, Huiro Palo y Huiro Flotador en la región de Atacama para la temporada extractiva y de recolección, año 2026…",
+      "enlace": "https://www.sernapesca.cl/normativas/res-ex-n-2964-26-12-2025-establece-distribucion-cuota-de-los-recursos-huiro-negro-huiro-palo-y-huiro-flotador-en-la-region-de-atacama-para-la-temporada-extractiva-y-de-recoleccion-ano-202/",
+      "fuente": "sernapesca.cl",
+      "fechaActo": "26-12-2025"
+    },
+    "situacion": null,
+    "dictacion": null,
+    "subpesca": "02-12-2026",
+    "sernapesca": null,
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131722_documento.pdf?ts=1796242388",
+    "urlSernapesca": null,
+    "do": null,
+    "estado": {
+      "clave": "pendiente",
+      "color": "#B0186E",
+      "rotulo": "Pendiente de entrada en vigencia",
+      "valor": "No consta en Sernapesca",
+      "nota": "Publicado en el sitio de Subpesca el 02-12-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-03 06:10:50",
+    "primeraObservacion": "2026-12-03 06:10:50",
+    "observaciones": 1
+  },
+  {
+    "id": "RES-2026-2863",
+    "rotulo": "Res. Ex. N° 2863-2026",
+    "titulo": "Establece Nómina de Especies Objetivo y de Fauna Acompañante y de Pesca Incidental Sometidas a los Artículos 7°A , 7°B y 7°C, de la Ley General de Pesca y Acuicultura para Pesquerías de Merluza del Sur y Congrio Dorado, Año 2026",
+    "tituloOficial": "Establece Nómina de Especies Objetivo y de Fauna Acompañante y de Pesca Incidental Sometidas a los Artículos 7°A , 7°B y 7°C, de la Ley General de Pesca y Acuicultura para Pesquerías de Merluza del Sur y Congrio Dorado, Año 2026",
+    "titularAuto": false,
+    "tema": "Conservación y medidas de administración",
+    "organo": "Subsecretaría de Pesca y Acuicultura",
+    "relevancia": "destacado",
+    "resumen": null,
+    "resumenAuto": true,
+    "primigenia": null,
+    "situacion": null,
+    "dictacion": "01-12-2026",
+    "subpesca": "01-12-2026",
+    "sernapesca": "04-12-2026",
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131711_documento.pdf?ts=1796149194",
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2863-establece-nomina-de-especies-objetivo-de-fauna-acompanante-y-de-pesca-incidental-sometidas-a-los-articulos-7a-7b-y-7c-de-la-ley-general-de-pesca-y-acuicultur/",
+    "do": {
+      "fecha": "2026-12-14",
+      "cve": "2913976",
+      "pdf": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/14/44623/01/2913976.pdf",
+      "titulo": "Extracto de resolución exenta número 2.863, de 2026.- Establece nómina de especies objetivo, de fauna acompañante y de pesca incidental sometidas a los artículos 7°A, 7°B y 7°C de la Ley General de Pesca y Acuicultura para pesquerías de Merluza del sur y Congrio dorado, año 2026",
+      "rotulo": "Extracto en el Diario Oficial",
+      "textoIntegroDO": false
+    },
+    "estado": {
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "04-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
+    },
+    "ediciones": [
+      "I-4"
+    ],
+    "ultimaObservacion": "2026-12-07 08:35:12",
+    "primeraObservacion": "2026-12-01 17:02:33",
+    "observaciones": 2
+  },
+  {
     "id": "RES-2026-2846",
     "rotulo": "Res. Ex. N° 2846-2026",
     "titulo": "RAE Ñuble-Biobío: plazo al 15-12-2026 para comunicar cambios 2027",
@@ -22,23 +551,30 @@
     "situacion": null,
     "dictacion": "30-11-2026",
     "subpesca": "30-11-2026",
-    "sernapesca": null,
+    "sernapesca": "04-12-2026",
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131692_documento.pdf?ts=1796065779",
-    "urlSernapesca": null,
-    "do": null,
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2846-establece-periodo-para-los-efectos-previstos-en-el-articulo-14-del-d-s-n296-de-2004-del-actual-ministerio-de-economia-fomento-y-turismo/",
+    "do": {
+      "fecha": "2026-12-14",
+      "cve": "2913969",
+      "pdf": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/14/44623/01/2913969.pdf",
+      "titulo": "Extracto de resolución exenta número 2.846, de 2026.- Establece período para los efectos previstos en el artículo 14 del decreto Nº 296, de 2004",
+      "rotulo": "Extracto en el Diario Oficial",
+      "textoIntegroDO": false
+    },
     "estado": {
-      "clave": "pendiente",
-      "color": "#B0186E",
-      "rotulo": "Pendiente de entrada en vigencia",
-      "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 30-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "04-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
     },
     "ediciones": [
       "M-2026-11"
     ],
-    "ultimaObservacion": "2026-11-30 17:08:20",
+    "ultimaObservacion": "2026-12-07 08:37:45",
     "primeraObservacion": "2026-11-30 17:08:20",
-    "observaciones": 1
+    "observaciones": 2
   },
   {
     "id": "RES-2026-2845",
@@ -55,23 +591,30 @@
     "situacion": null,
     "dictacion": "30-11-2026",
     "subpesca": "30-11-2026",
-    "sernapesca": null,
+    "sernapesca": "04-12-2026",
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131691_documento.pdf?ts=1796065603",
-    "urlSernapesca": null,
-    "do": null,
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2845-establecio-distribucion-historica-de-las-fracciones-artesanales-de-las-cuotas-que-indica/",
+    "do": {
+      "fecha": "2026-12-14",
+      "cve": "2913988",
+      "pdf": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/14/44623/01/2913988.pdf",
+      "titulo": "Extracto de resolución exenta número 2.845, de 2026.- Modifica resolución N° 2.989 exenta, de 2025",
+      "rotulo": "Extracto en el Diario Oficial",
+      "textoIntegroDO": false
+    },
     "estado": {
-      "clave": "pendiente",
-      "color": "#B0186E",
-      "rotulo": "Pendiente de entrada en vigencia",
-      "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 30-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "04-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
     },
     "ediciones": [
       "M-2026-11"
     ],
-    "ultimaObservacion": "2026-11-30 17:08:00",
+    "ultimaObservacion": "2026-12-07 08:38:32",
     "primeraObservacion": "2026-11-30 17:08:00",
-    "observaciones": 1
+    "observaciones": 2
   },
   {
     "id": "RES-2026-2843",
@@ -97,7 +640,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 30-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 30-11-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-11-30 17:07:43",
@@ -122,13 +665,20 @@
     "sernapesca": null,
     "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131676_documento.pdf?ts=1796045881",
     "urlSernapesca": null,
-    "do": null,
+    "do": {
+      "fecha": "2026-12-14",
+      "cve": "2913982",
+      "pdf": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/14/44623/01/2913982.pdf",
+      "titulo": "Extracto de resolución exenta número 2.844, de 2026.- Modifica resolución N° 3.050 exenta, de 2025",
+      "rotulo": "Extracto en el Diario Oficial",
+      "textoIntegroDO": false
+    },
     "estado": {
       "clave": "pendiente",
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 30-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 30-11-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "M-2026-11"
@@ -161,7 +711,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 23-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 23-11-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "M-2026-11"
@@ -194,7 +744,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 19-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 19-11-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-11-20 08:34:56",
@@ -296,7 +846,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 12-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 12-11-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-3",
@@ -324,13 +874,20 @@
     "sernapesca": "12-11-2026",
     "urlSubpesca": null,
     "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n-1785-12-06-2026-modifica-la-resolucion-exenta-numero-2441-de-2012-del-servicio-nacional-de-pesca-y-acuicultura-que-aprobo-la-evaluacion-para-la-importacion-de-especies-ornamentales/",
-    "do": null,
+    "do": {
+      "fecha": "2026-12-10",
+      "cve": "2911447",
+      "pdf": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/10/44620/01/2911447.pdf",
+      "titulo": "Extracto de resolución exenta número DN-01785/2026, de 2026.- Modifica resolución N° 2.441 exenta, de 2012",
+      "rotulo": "Extracto en el Diario Oficial",
+      "textoIntegroDO": false
+    },
     "estado": {
       "clave": "pendiente",
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 12-11-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 12-11-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-3",
@@ -371,7 +928,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 05-11-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 05-11-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-3",
@@ -691,7 +1248,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 30-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 30-10-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-3",
@@ -725,7 +1282,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 30-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 30-10-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-3",
@@ -815,7 +1372,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 28-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 28-10-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-3",
@@ -849,14 +1406,14 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 13-10-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 13-10-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
     ],
-    "ultimaObservacion": "2026-10-23 17:02:07",
+    "ultimaObservacion": "2026-12-10 17:00:33",
     "primeraObservacion": "2026-10-23 17:02:07",
-    "observaciones": 1
+    "observaciones": 2
   },
   {
     "id": "RES-2026-2901",
@@ -864,32 +1421,41 @@
     "titulo": "Declara zonificación en la categoría de zona infectada por el virus de la anemia infecciosa del salmón (ISAv) el área de influencia del centro de cultivo Izaza, código 110644, del Registro Nacional de Acuicultura, en la agrupación de concesiones N° 20 de la Región de Aysén, y declara zona en vigilancia las agrupaciones de concesiones de salmónidos 19B, 20 y 21A",
     "tituloOficial": "Declara zonificación en la categoría de zona infectada por el virus de la anemia infecciosa del salmón (ISAv) el área de influencia del centro de cultivo Izaza, código 110644, del Registro Nacional de Acuicultura, en la agrupación de concesiones N° 20 de la Región de Aysén, y declara zona en vigilancia las agrupaciones de concesiones de salmónidos 19B, 20 y 21A",
     "titularAuto": false,
-    "tema": "Acuicultura",
+    "tema": "Acceso al recurso y distribución de cuotas",
     "organo": "Servicio Nacional de Pesca y Acuicultura",
     "relevancia": "destacado",
-    "resumen": null,
+    "resumen": "Modifícase el resuelvo 1° de la Resolución Exenta N° 58, de 2026, de esta Subsecretaría, y sus modificaciones, que estableció la distribución histórica de la fracción artesanal de la cuota global de captura de anchoveta ( Engraulis ringens…",
     "resumenAuto": true,
-    "primigenia": null,
+    "primigenia": {
+      "id": "RES-2026-58",
+      "rotulo": "Res. Ex. N° 58/2026",
+      "cita": "Resolución Exenta N° 58, de 2026",
+      "origen": "resolutivo",
+      "titulo": "Distribución historica de la fracción artesanal de pesquerías de anchoveta y sardina comun en las regiones de nuble y del biobio año 2026…",
+      "enlace": "https://www.sernapesca.cl/normativas/res-ex-n-58-12-01-2026-distribucion-historica-de-la-fraccion-artesanal-de-pesquerias-de-anchoveta-y-sardina-comun-en-las-regiones-de-nuble-y-del-biobio-ano-2026/",
+      "fuente": "sernapesca.cl"
+    },
     "situacion": null,
     "dictacion": "24-09-2026",
-    "subpesca": null,
-    "sernapesca": "24-09-2026",
-    "urlSubpesca": null,
-    "urlSernapesca": "https://www.sernapesca.cl/app/uploads/2018/03/Res.-Ex.-DN-02901.2026-Zonificacion-Aysen-Sept-2026.pdf",
+    "subpesca": "07-12-2026",
+    "sernapesca": "11-12-2026",
+    "urlSubpesca": "https://www.subpesca.cl/portal/615/articles-131768_documento.pdf?ts=1796652579",
+    "urlSernapesca": "https://www.sernapesca.cl/normativas/res-ex-n2901-establecio-distribucion-historica-de-la-fraccion-artesanal-de-la-cuota-global-de-captura-de-recursos-que-indica/",
     "do": null,
     "estado": {
-      "clave": "pendiente",
-      "color": "#B0186E",
-      "rotulo": "Pendiente de entrada en vigencia",
-      "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 24-09-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "clave": "firme",
+      "color": "#1F5E85",
+      "rotulo": "Vigente desde el",
+      "valor": "11-12-2026",
+      "nota": "Fecha de la última publicación del texto íntegro (art. 174 LGPA)."
     },
     "ediciones": [
-      "I-2"
+      "I-2",
+      "I-4"
     ],
-    "ultimaObservacion": "2026-10-23 17:01:58",
+    "ultimaObservacion": "2026-12-11 17:03:47",
     "primeraObservacion": "2026-10-23 17:01:58",
-    "observaciones": 1
+    "observaciones": 4
   },
   {
     "id": "RES-2026-1151",
@@ -923,7 +1489,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 16-04-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 16-04-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-10-23 17:01:41",
@@ -961,7 +1527,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 14-04-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 14-04-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-10-23 17:01:20",
@@ -992,7 +1558,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 20-08-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 20-08-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-10-23 17:01:11",
@@ -1035,7 +1601,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 22-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 22-10-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1084,7 +1650,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 22-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 22-10-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1132,7 +1698,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 16-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 16-10-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1177,7 +1743,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 13-10-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 13-10-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1217,7 +1783,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 08-10-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 08-10-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-11-27 18:13:11",
@@ -1255,7 +1821,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 08-10-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 08-10-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-10-08 17:00:30",
@@ -1434,7 +2000,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 05-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 05-10-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1482,7 +2048,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 05-10-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 05-10-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1607,7 +2173,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Subpesca",
-      "nota": "Publicado en el sitio de Sernapesca el 02-10-2026. Al 30-11-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Sernapesca el 02-10-2026. Al 16-12-2026 no consta su publicación en el de Subpesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1695,7 +2261,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 28-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 28-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -1919,7 +2485,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-15 08:39:51",
@@ -1957,7 +2523,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-15 08:39:48",
@@ -2033,7 +2599,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-15 08:39:41",
@@ -2071,7 +2637,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-15 08:39:38",
@@ -2111,7 +2677,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-1"
@@ -2151,7 +2717,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-15 08:39:32",
@@ -2189,7 +2755,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-1"
@@ -2229,7 +2795,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-1"
@@ -2277,7 +2843,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 14-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-2"
@@ -2400,7 +2966,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:28:19",
@@ -2438,7 +3004,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:28:09",
@@ -2476,7 +3042,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:59",
@@ -2514,7 +3080,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:56",
@@ -2552,7 +3118,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:53",
@@ -2595,7 +3161,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [
       "I-1"
@@ -2635,7 +3201,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:47",
@@ -2673,7 +3239,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:43",
@@ -2711,7 +3277,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:39",
@@ -2749,7 +3315,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:34",
@@ -2787,7 +3353,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:24",
@@ -2825,7 +3391,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 11-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:15",
@@ -2863,7 +3429,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:27:07",
@@ -2901,7 +3467,7 @@
       "color": "#B0186E",
       "rotulo": "Pendiente de entrada en vigencia",
       "valor": "No consta en Sernapesca",
-      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 30-11-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
+      "nota": "Publicado en el sitio de Subpesca el 10-09-2026. Al 16-12-2026 no consta su publicación en el de Sernapesca; regirá desde que se publique en él."
     },
     "ediciones": [],
     "ultimaObservacion": "2026-09-11 14:26:56",

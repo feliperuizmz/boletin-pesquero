@@ -1,0 +1,30 @@
+﻿MANIFIESTO DE OBSERVACION - Boletin juridico pesquero
+Fecha de corrida (Chile): 2026-12-04 12:51:10
+Fuente: sitemaps publicos de sernapesca.cl
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 4634A9BEB5CAD93CE7BDC6EFC03F2C39F81FC1EF187E9DE143C1BA416AAB1F57
+Actos observados por primera vez: 2
+
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2875
+Fecha del acto   : 02-12-2026
+Materia          : autoriza a antarctic qrill fisheries chile spa para operar nave en areas que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-n-2875-02-12-2026-autoriza-a-antarctic-qrill-fisheries-chile-spa-para-operar-nave-en-areas-que-indica/
+lastmod del sitio: 2026-12-03T23:46:05+00:00
+Observado (Chile): 2026-12-04 12:51:44
+SHA-256 HTML     : F619C05AD9CA0852DAB249452247D37A30184ACFA0BA7651120BDB4182871589
+SHA-256 PDF      : CD0C1D4A7A1619592E0D423D49C852A8B4388A8BCA5F695920D1469995D6EC98
+Archivo web      :    (fallo: HTTP 404; en cola de reintento)
+----------------------------------------
+Tipo/Numero      : otro 
+Fecha del acto   : 
+Materia          : res ex 3040 2026 modifica descanso sanitario acs 6
+URL              : https://www.sernapesca.cl/normativas/res-ex-3040-2026-modifica-descanso-sanitario-acs-6/
+lastmod del sitio: 2026-12-03T16:35:39+00:00
+Observado (Chile): 2026-12-04 12:55:51
+SHA-256 HTML     : 5AA7AD631FC67ACC452931BF8EF06CC607ADA30F09AE72B804C518E39FF6832B
+SHA-256 PDF      : 0EC015D975865A30C277180C72CBD7BBAC6FD974138941F510DBA1E4826E8528
+Archivo web      :    (fallo: No es posible conectar con el servidor remoto; en cola de reintento)
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 5033C5F3D4DFAF767906C3D30227350755689D279A3BE5AB611DCD1159B45429

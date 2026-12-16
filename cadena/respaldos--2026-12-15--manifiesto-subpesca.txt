@@ -1,0 +1,26 @@
+﻿MANIFIESTO DE OBSERVACION - Subpesca (textos integros)
+Fecha de corrida (Chile): 2026-12-15 17:00:37
+Fuente: https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 3965C71437E100F8C3646B46D3DFF8DE71849D716C134AC84B49973C0C400F9D
+Actos observados por primera vez: 2
+
+----------------------------------------
+Tipo/Numero        : Dec. Ex. Folio 202600211
+Publicado en web   : 15-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-15 17:00:38
+Materia            : Dec. Ex. Folio 202600211 Nombra Miembros de los Comités Científicos Técnicos Contemplados en la Ley General de Pesca y Acuicultura y Declara Vacantes Cupos que Indica. (Publicado en Página Web 15-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131845_documento.pdf?ts=1797336734
+SHA-256 PDF        : 4078E8C53922BA745E64A80B68FF6CE1A4E98CBC667B33405699AA7A309AC00A
+Archivo web        : https://web.archive.org/web/20261215200040/https://www.subpesca.cl/portal/615/articles-131845_documento.pdf?ts=1797336734
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2989-2026
+Publicado en web   : 15-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-15 17:00:54
+Materia            : Res. Ex. N° 2989-2026, Autoriza cesión Anchoveta y Sardina común, Región de Los Lagos a La Araucanía. (Publicado en Página Web 15-12-2026).
+URL                : https://www.subpesca.cl/portal/615/articles-131846_documento.pdf?ts=1797337711
+SHA-256 PDF        : EC83CB35814342FA412806113968B2F877F5B31B4538160CAFA929D30FCBFE99
+Archivo web        : https://web.archive.org/web/20261215200056/https://www.subpesca.cl/portal/615/articles-131846_documento.pdf?ts=1797337711
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 1CB3106606F2E6BB17AB1042EB13B6C26E8563B6F94C425C7B4D8DFAA9400497

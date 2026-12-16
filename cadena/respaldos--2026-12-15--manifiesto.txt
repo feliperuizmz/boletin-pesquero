@@ -1,0 +1,160 @@
+﻿MANIFIESTO DE OBSERVACION - Boletin juridico pesquero
+Fecha de corrida (Chile): 2026-12-15 08:17:41
+Fuente: sitemaps publicos de sernapesca.cl
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 26534E52F7572D3C79DA8299B7326202ED867D8844696B4176D0544141D3313B
+Actos observados por primera vez: 15
+
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-679
+Fecha del acto   : 
+Materia          : res ex ne 2026 679 deniega solicitud de pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-679-deniega-solicitud-de-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-14T21:45:18+00:00
+Observado (Chile): 2026-12-15 08:18:13
+SHA-256 HTML     : B97DC64B400F6C60C2561F200E3F40F8BF109588CFCC21407358AA90DE6476E1
+SHA-256 PDF      : 82C6297EC5CF76B1029542C7229266C4F136993EE28A5C9D56F674BF970BCD1D
+Archivo web      : https://web.archive.org/web/20261215111855/https://www.sernapesca.cl/normativas/res-ex-ne-2026-679-deniega-solicitud-de-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-676
+Fecha del acto   : 
+Materia          : res ex ne 2026 676 autoriza a servicios estudios ambientales rodrigo pardo luksic e i r l para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-676-autoriza-a-servicios-estudios-ambientales-rodrigo-pardo-luksic-e-i-r-l-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-14T21:42:54+00:00
+Observado (Chile): 2026-12-15 08:19:22
+SHA-256 HTML     : E47496F4D1C45BBD521B03C5BCDB460B2139D1D1C4BA886265658F4F9946E626
+SHA-256 PDF      : 72C5CDD959EBC5CF9E5A9E8CC9363E77906B0B55FB1D39C1A80223C3B145F7A0
+Archivo web      : https://web.archive.org/web/20261215111935/https://www.sernapesca.cl/normativas/res-ex-ne-2026-676-autoriza-a-servicios-estudios-ambientales-rodrigo-pardo-luksic-e-i-r-l-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-675
+Fecha del acto   : 
+Materia          : res ex ne 2026 675 autoriza a centro de investigacion en recursos naturales spa para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-675-autoriza-a-centro-de-investigacion-en-recursos-naturales-spa-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-14T21:39:16+00:00
+Observado (Chile): 2026-12-15 08:19:57
+SHA-256 HTML     : B01EB0F5D9A2CD964AD0A923510BBE061447839F046C25A50062D12A3D773B3C
+SHA-256 PDF      : B0730584FB7B491383CCD142304FD76524DDEF91FB12BBAA8B90FF4DB1E84316
+Archivo web      : https://web.archive.org/web/20261215112014/https://www.sernapesca.cl/normativas/res-ex-ne-2026-675-autoriza-a-centro-de-investigacion-en-recursos-naturales-spa-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-674
+Fecha del acto   : 
+Materia          : res ex ne 2026 674 autoriza a dss s a para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-674-autoriza-a-dss-s-a-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-14T21:39:00+00:00
+Observado (Chile): 2026-12-15 08:20:35
+SHA-256 HTML     : 22461DFAE5C844C45CE75148503305CAD43D9625B08A9BAEEB810F8688F5B45A
+SHA-256 PDF      : 6DB92363EB02F9ACEB5ED71FE69937CED4A428A4E73B1ABF8CA3F2BD666C6E43
+Archivo web      : https://web.archive.org/web/20261215112138/https://www.sernapesca.cl/normativas/res-ex-ne-2026-674-autoriza-a-dss-s-a-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-673
+Fecha del acto   : 
+Materia          : res ex ne 2026 673 autoriza a asigma spa para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-673-autoriza-a-asigma-spa-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-14T20:42:16+00:00
+Observado (Chile): 2026-12-15 08:22:06
+SHA-256 HTML     : 4C7137300518468B8048835BB5F89AB0AF0892C0F9AE5AE2F6412350A4AFFA32
+SHA-256 PDF      : 310E5D39DF51B5C86862C0C08775E65E68F08B071C01F667D2AFE9318AC9183F
+Archivo web      : https://web.archive.org/web/20261215112221/https://www.sernapesca.cl/normativas/res-ex-ne-2026-673-autoriza-a-asigma-spa-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-672
+Fecha del acto   : 
+Materia          : res ex ne 2026 672 autoriza a empresas de estudios monitoreos y mediciones ambientales geaambiental spa para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-672-autoriza-a-empresas-de-estudios-monitoreos-y-mediciones-ambientales-geaambiental-spa-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-14T20:39:40+00:00
+Observado (Chile): 2026-12-15 08:22:42
+SHA-256 HTML     : 4593F432B64AC0C91F315D6AE9E7540AF1F6D931F3F30C32DF03AD8E8E3AB245
+SHA-256 PDF      : 763149D22F54853E3FD71857CFC4897D7B73BD7B1C92DF487357ED24876CB119
+Archivo web      : https://web.archive.org/web/20261215112258/https://www.sernapesca.cl/normativas/res-ex-ne-2026-672-autoriza-a-empresas-de-estudios-monitoreos-y-mediciones-ambientales-geaambiental-spa-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-671
+Fecha del acto   : 
+Materia          : res ex ne 2026 671 autoriza a universidad de concepcion para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-671-autoriza-a-universidad-de-concepcion-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-14T20:37:39+00:00
+Observado (Chile): 2026-12-15 08:23:19
+SHA-256 HTML     : 6344C0F2F2785187FCEDABE5DC28848793296D05A76708D08EF34C25E3518902
+SHA-256 PDF      : 7FB1A1B2B2882F19971F24A2A9E77F9B78DD50F1B9E43105D1956249572EEE13
+Archivo web      : https://web.archive.org/web/20261215112334/https://www.sernapesca.cl/normativas/res-ex-ne-2026-671-autoriza-a-universidad-de-concepcion-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-670
+Fecha del acto   : 
+Materia          : res ex ne 2026 670 autoriza a selk servicio ambiental spa para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-670-autoriza-a-selk-servicio-ambiental-spa-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-14T20:33:41+00:00
+Observado (Chile): 2026-12-15 08:23:56
+SHA-256 HTML     : A390DA1979CC25D80B94AB64F04568312672FA7761E79EBC12A64CF74CD78ADC
+SHA-256 PDF      : 251D472001FAAE171DF4CC76331617ECDBAAFE8B7E3A0C942509F6A504919DBA
+Archivo web      : https://web.archive.org/web/20261215112413/https://www.sernapesca.cl/normativas/res-ex-ne-2026-670-autoriza-a-selk-servicio-ambiental-spa-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2970-2026
+Fecha del acto   : 
+Materia          : res ex n2970 modifica resolucion exenta n2846 de 2026 de esta subsecretaria que establece periodo para los efectos previstos en el articulo 14 del d s n296 de 2004 del actual
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2970-modifica-resolucion-exenta-n2846-de-2026-de-esta-subsecretaria-que-establece-periodo-para-los-efectos-previstos-en-el-articulo-14-del-d-s-n296-de-2004-del-actual/
+lastmod del sitio: 2026-12-14T20:32:16+00:00
+Observado (Chile): 2026-12-15 08:24:35
+SHA-256 HTML     : B20B57233E33B89B512C02295FC0347E75EC5DFAF38D8411327F4D92A3F5574E
+SHA-256 PDF      : 9E0DBC7241B430580ABCCB68151A0103090AC0D5682982975AD3192F0BDBFAFA
+Archivo web      : https://web.archive.org/web/20261215112453/https://www.sernapesca.cl/normativas/res-ex-n2970-modifica-resolucion-exenta-n2846-de-2026-de-esta-subsecretaria-que-establece-periodo-para-los-efectos-previstos-en-el-articulo-14-del-d-s-n296-de-2004-del-actual/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2962-2026
+Fecha del acto   : 
+Materia          : res ex n2962 modifica la resolucion que fijo densidad de cultivo para las concesiones de acuicultura de titularidad de australis mar s a y salmones islas del sur limitada como grupo empres
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2962-modifica-la-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-australis-mar-s-a-y-salmones-islas-del-sur-limitada-como-grupo-empres/
+lastmod del sitio: 2026-12-14T20:30:04+00:00
+Observado (Chile): 2026-12-15 08:25:15
+SHA-256 HTML     : 7DAAD83846817F57AFA84AA9829572DC3D11711515DC65463C267F00141F60F6
+SHA-256 PDF      : 5B3782BBFD9A29073917277CD18AA0EF989B84A1E20856B4D20BA0CE30FEA31B
+Archivo web      : https://web.archive.org/web/20261215112535/https://www.sernapesca.cl/normativas/res-ex-n2962-modifica-la-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-australis-mar-s-a-y-salmones-islas-del-sur-limitada-como-grupo-empres/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2960-2026
+Fecha del acto   : 
+Materia          : res ex n2960 establecio los puntos biologicos de referencia pbr para pesquerias administradas con licencias transables de pesca
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2960-establecio-los-puntos-biologicos-de-referencia-pbr-para-pesquerias-administradas-con-licencias-transables-de-pesca/
+lastmod del sitio: 2026-12-14T20:27:41+00:00
+Observado (Chile): 2026-12-15 08:25:56
+SHA-256 HTML     : 63E043C92761FFE48851EF0D03C34EB73F224B96F425A673BCA7D09AF99772CE
+SHA-256 PDF      : 85DC2B31F313B08841CA015EC334C06A17A7A7CF14A9AC6E48758A5365F29E20
+Archivo web      : https://web.archive.org/web/20261215112614/https://www.sernapesca.cl/normativas/res-ex-n2960-establecio-los-puntos-biologicos-de-referencia-pbr-para-pesquerias-administradas-con-licencias-transables-de-pesca/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2928-2026
+Fecha del acto   : 
+Materia          : res ex n2928 establecio reglas de utilizacion de aumento regional de la fraccion artesanal de los recursos que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2928-establecio-reglas-de-utilizacion-de-aumento-regional-de-la-fraccion-artesanal-de-los-recursos-que-indica/
+lastmod del sitio: 2026-12-14T20:25:35+00:00
+Observado (Chile): 2026-12-15 08:26:35
+SHA-256 HTML     : 0159A7026382143FE0A9CB1F3D3EB95F3C7B5F40DA94448DE4D796F24EC3C322
+SHA-256 PDF      : 49A6C3B9A6FCFCDC0F3582D4FB673525440D1BFAA44953F0770B1864130948BF
+Archivo web      : https://web.archive.org/web/20261215112656/https://www.sernapesca.cl/normativas/res-ex-n2928-establecio-reglas-de-utilizacion-de-aumento-regional-de-la-fraccion-artesanal-de-los-recursos-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2898-2026
+Fecha del acto   : 
+Materia          : res ex n2898 establecio la distribucion historica de la fraccion artesanal de la cuota global de captura del recurso que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2898-establecio-la-distribucion-historica-de-la-fraccion-artesanal-de-la-cuota-global-de-captura-del-recurso-que-indica/
+lastmod del sitio: 2026-12-14T20:22:20+00:00
+Observado (Chile): 2026-12-15 08:27:24
+SHA-256 HTML     : 228889C91BE55FC258FFD3CAEE2D9F6501CEDE5300257A65B702469E395C7ABF
+SHA-256 PDF      : 24BBC61C1F99C7A666F56DCACB5E329CF680D36B671B4F81A1CC1B1C5F75901C
+Archivo web      : https://web.archive.org/web/20261215112742/https://www.sernapesca.cl/normativas/res-ex-n2898-establecio-la-distribucion-historica-de-la-fraccion-artesanal-de-la-cuota-global-de-captura-del-recurso-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2941-2026
+Fecha del acto   : 
+Materia          : res ex n2941 autoriza a armadores artesanales de la region del biobio para capturar cuota de jurel transferida de acuerdo a la regulacion de la organizacion regional de pesca del pacifico su
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2941-autoriza-a-armadores-artesanales-de-la-region-del-biobio-para-capturar-cuota-de-jurel-transferida-de-acuerdo-a-la-regulacion-de-la-organizacion-regional-de-pesca-del-pacifico-su/
+lastmod del sitio: 2026-12-14T20:19:55+00:00
+Observado (Chile): 2026-12-15 08:28:04
+SHA-256 HTML     : 60424E5812D10CD2242238EB77BBCEB5DE8C12D4375A97B35383A857FBB82622
+SHA-256 PDF      : 8C842B5C2DDCF374EB9B0F5BBE3319FFE5D7F468BAA456CBAA761EC8EC0E5187
+Archivo web      : https://web.archive.org/web/20261215112823/https://www.sernapesca.cl/normativas/res-ex-n2941-autoriza-a-armadores-artesanales-de-la-region-del-biobio-para-capturar-cuota-de-jurel-transferida-de-acuerdo-a-la-regulacion-de-la-organizacion-regional-de-pesca-del-pacifico-su/
+----------------------------------------
+Tipo/Numero      : Decreto 202600231
+Fecha del acto   : 
+Materia          : dto ex n202600231 fija valor de sancion de especies hidrobiologicas que indica periodo 2026 2027
+URL              : https://www.sernapesca.cl/normativas/dto-ex-n202600231-fija-valor-de-sancion-de-especies-hidrobiologicas-que-indica-periodo-2026-2027/
+lastmod del sitio: 2026-12-14T20:16:47+00:00
+Observado (Chile): 2026-12-15 08:28:47
+SHA-256 HTML     : F1C03472BB4D458C4F6E1EE47FC62011AB9C0CEBE9DCF36CD71A5AC30B7B6E13
+SHA-256 PDF      : 79E943CEA8D42E0EB54B4BDA821BD6C5DFC6F1F3154C717427A6CA6118F8E1C2
+Archivo web      : https://web.archive.org/web/20261215112904/https://www.sernapesca.cl/normativas/dto-ex-n202600231-fija-valor-de-sancion-de-especies-hidrobiologicas-que-indica-periodo-2026-2027/
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): B0A9C2290E06B889215C035C30B7E872595039250B0557D95EFA47B254011F4F

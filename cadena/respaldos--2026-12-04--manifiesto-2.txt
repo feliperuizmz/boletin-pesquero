@@ -1,0 +1,150 @@
+﻿MANIFIESTO DE OBSERVACION - Boletin juridico pesquero
+Fecha de corrida (Chile): 2026-12-04 17:00:04
+Fuente: sitemaps publicos de sernapesca.cl
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 58C383596B8F321A90A1CEDC1FF5A88FACCD9879965C8A5F6438EDCEE4AFC329
+Actos observados por primera vez: 14
+
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-638
+Fecha del acto   : 
+Materia          : res ex ne 2026 638 autoriza a termogestion spa para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-638-autoriza-a-termogestion-spa-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T20:00:04+00:00
+Observado (Chile): 2026-12-04 17:00:41
+SHA-256 HTML     : 5C6DDD87A81BC3CDBB6CB3C98210A10BF13F2DB201259D17C57ADADA8474E9D6
+SHA-256 PDF      : C26753571CB3E4C56553E75F7C2E17DF25A6ABDC8C6C07B682521326BDEC46D1
+Archivo web      : https://web.archive.org/web/20261204200228/https://www.sernapesca.cl/normativas/res-ex-ne-2026-638-autoriza-a-termogestion-spa-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-637
+Fecha del acto   : 
+Materia          : res ex ne 2026 637 autoriza a pontificia universidad catolica de valparaiso para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-637-autoriza-a-pontificia-universidad-catolica-de-valparaiso-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T19:58:33+00:00
+Observado (Chile): 2026-12-04 17:02:52
+SHA-256 HTML     : 967121A4C854BA4AC09453D072F80D44772EE190F7EEDBD77F7BFF625F72A6C1
+SHA-256 PDF      : EA760B6348EA32EFC6C3587A57F6D29A7B626E856397B341F039F336664E6C45
+Archivo web      : https://web.archive.org/web/20261204200322/https://www.sernapesca.cl/normativas/res-ex-ne-2026-637-autoriza-a-pontificia-universidad-catolica-de-valparaiso-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-636
+Fecha del acto   : 
+Materia          : res ex ne 2026 636 autoriza a solam asesorias ambientales limitada para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-636-autoriza-a-solam-asesorias-ambientales-limitada-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T19:56:53+00:00
+Observado (Chile): 2026-12-04 17:03:40
+SHA-256 HTML     : D4A65EB4871A3302433DB63A9706C2A9998D3660C5C5247D84E54B0F77E6D5E9
+SHA-256 PDF      : ACC174FC0EB4D4617625F15B11449E695D728547440D85FE9E426457ACB0F028
+Archivo web      : https://web.archive.org/web/20261204200410/https://www.sernapesca.cl/normativas/res-ex-ne-2026-636-autoriza-a-solam-asesorias-ambientales-limitada-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-635
+Fecha del acto   : 
+Materia          : res ex ne 2026 635 autoriza a dss s a para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-635-autoriza-a-dss-s-a-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T19:55:26+00:00
+Observado (Chile): 2026-12-04 17:04:30
+SHA-256 HTML     : 7DA5F1423E1F818E1F93AE618F2B2C5A331187D25A6B3E126862A2B3E1B0E226
+SHA-256 PDF      : 7B10192B5A94EE5BF2F054048641551F6F4DAF6B9B4C6D36CAAC61F74E951BD0
+Archivo web      : https://web.archive.org/web/20261204200513/https://www.sernapesca.cl/normativas/res-ex-ne-2026-635-autoriza-a-dss-s-a-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-634
+Fecha del acto   : 
+Materia          : res ex ne 2026 634 autoriza a solam asesorias ambientales limitada para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-634-autoriza-a-solam-asesorias-ambientales-limitada-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T19:54:04+00:00
+Observado (Chile): 2026-12-04 17:05:31
+SHA-256 HTML     : E3A7E8FD075509839D0E55C360FD4409625A148E4B5E3CE7B6D149D6D99538BE
+SHA-256 PDF      : E8F65839501FBF0AA1DA1CE14265FE4989DF3D8046C22FFE4C5A34855E7C6C7D
+Archivo web      : https://web.archive.org/web/20261204200556/https://www.sernapesca.cl/normativas/res-ex-ne-2026-634-autoriza-a-solam-asesorias-ambientales-limitada-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-631
+Fecha del acto   : 
+Materia          : res ex ne 2026 631 autoriza a geam chile ltda para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-631-autoriza-a-geam-chile-ltda-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T19:52:19+00:00
+Observado (Chile): 2026-12-04 17:06:14
+SHA-256 HTML     : 9E06B8898DC88D02AF92945ACCE95497327B030B406B95AACDA6982F68E00959
+SHA-256 PDF      : 705BD2EBC646A0D4219DD878AA271DD6526157303DE71FF7663377944373D750
+Archivo web      : https://web.archive.org/web/20261204200651/https://www.sernapesca.cl/normativas/res-ex-ne-2026-631-autoriza-a-geam-chile-ltda-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-630
+Fecha del acto   : 
+Materia          : res ex ne 2026 630 autoriza a evelyn bustos rios para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-630-autoriza-a-evelyn-bustos-rios-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T19:48:47+00:00
+Observado (Chile): 2026-12-04 17:07:08
+SHA-256 HTML     : BCB8E609D0F2F6847CC9C1FCC81FCDC32EA4E53662E65A319716E2A4FF0A7598
+SHA-256 PDF      : 28FE45DF14F00F7C4CC0C517F4AB723E8B72D346231A3AFD5F22B029EC635D90
+Archivo web      : https://web.archive.org/web/20261204200730/https://www.sernapesca.cl/normativas/res-ex-ne-2026-630-autoriza-a-evelyn-bustos-rios-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-629
+Fecha del acto   : 
+Materia          : res ex ne 2026 629 autoriza a servicios e inversiones pramar spa para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-629-autoriza-a-servicios-e-inversiones-pramar-spa-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T19:47:21+00:00
+Observado (Chile): 2026-12-04 17:07:49
+SHA-256 HTML     : 6AD2F8022116A689A5FDE47798D46605D47917783EB0A11ED3643A074616C92A
+SHA-256 PDF      : A224B50207783E802D1284489535D6D016B312EC4FE793561801C5193D893246
+Archivo web      : https://web.archive.org/web/20261204200803/https://www.sernapesca.cl/normativas/res-ex-ne-2026-629-autoriza-a-servicios-e-inversiones-pramar-spa-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2757-2026
+Fecha del acto   : 
+Materia          : res ex n2757 modifica la resolucion que fijo densidad de cultivo para las concesiones de acuicultura de titularidad de southern cross seafoods s a salmones humboldt spa cermaq chile s a
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2757-modifica-la-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-southern-cross-seafoods-s-a-salmones-humboldt-spa-cermaq-chile-s-a/
+lastmod del sitio: 2026-12-04T19:45:51+00:00
+Observado (Chile): 2026-12-04 17:08:22
+SHA-256 HTML     : 04CBD5A0769599DD06DEE035A5FD00FDBBD1E45A0E4B7996B8A8247155C417F6
+SHA-256 PDF      : 1192270987FCF8334BEC8B0DD4CA0D7492A77A089AD75EF27E08DB4A7D095457
+Archivo web      : https://web.archive.org/web/20261204200839/https://www.sernapesca.cl/normativas/res-ex-n2757-modifica-la-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-southern-cross-seafoods-s-a-salmones-humboldt-spa-cermaq-chile-s-a/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2756-2026
+Fecha del acto   : 
+Materia          : res ex n2756 modifica resolucion que fijo densidad de cultivo para las concesiones de acuicultura de titularidad de salmones de chile y productora s a salmoconcesiones s a y salmoconcesio
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2756-modifica-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-salmones-de-chile-y-productora-s-a-salmoconcesiones-s-a-y-salmoconcesio/
+lastmod del sitio: 2026-12-04T19:43:12+00:00
+Observado (Chile): 2026-12-04 17:08:57
+SHA-256 HTML     : 9530694D3494FA9BE2E3A6E7459F467754EC4C96D38E324F84EA877FC0A01D33
+SHA-256 PDF      : 79C65E5FA1A4911A73C6BB33252884C188589007C9A0224DEA690E4A9CD12AE0
+Archivo web      : https://web.archive.org/web/20261204200941/https://www.sernapesca.cl/normativas/res-ex-n2756-modifica-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-salmones-de-chile-y-productora-s-a-salmoconcesiones-s-a-y-salmoconcesio/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-632
+Fecha del acto   : 
+Materia          : res ex ne 2026 632 autoriza a ecotecnos s a para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-632-autoriza-a-ecotecnos-s-a-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-04T19:39:23+00:00
+Observado (Chile): 2026-12-04 17:09:59
+SHA-256 HTML     : EF5BB2EDC07D23FA6EF94B87520E7569D0F115972D2E89FCDE0B1B1F554AC3FD
+SHA-256 PDF      : DCA0915B4DDA1F2383494AF32446065D1EB628AC78281ACB1542B9AADB6591A9
+Archivo web      : https://web.archive.org/web/20261204201022/https://www.sernapesca.cl/normativas/res-ex-ne-2026-632-autoriza-a-ecotecnos-s-a-para-realizar-pesca-de-investigacion-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2713-2026
+Fecha del acto   : 
+Materia          : res ex n2713 modifica resolucion que fijo densidad de cultivo para las concesiones de acuicultura de productos del mar ventisqueros s a
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2713-modifica-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-productos-del-mar-ventisqueros-s-a/
+lastmod del sitio: 2026-12-04T19:37:48+00:00
+Observado (Chile): 2026-12-04 17:10:50
+SHA-256 HTML     : D2327B825A8F87ED6B2B939AC9AC0942B54E784E27F302FD52E6D8B7C6A4088F
+SHA-256 PDF      : F63937F915EEDE51B80A389F7BA79C4D0BCBEA6E332BCA53489534E495F4658B
+Archivo web      : https://web.archive.org/web/20261204201120/https://www.sernapesca.cl/normativas/res-ex-n2713-modifica-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-productos-del-mar-ventisqueros-s-a/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2712-2026
+Fecha del acto   : 
+Materia          : res ex n2712 modifica resolucion que fijo densidad de cultivo para las concesiones de acuicultura de titularidad de exportadora los fiordos limitada
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2712-modifica-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-exportadora-los-fiordos-limitada/
+lastmod del sitio: 2026-12-04T19:35:48+00:00
+Observado (Chile): 2026-12-04 17:11:38
+SHA-256 HTML     : 708AA7564F7E14FD2AB7F1FC4D741349AA1F4DA7D77A8FD7B40513F7ACBA8919
+SHA-256 PDF      : 36C238B3B32E32E695B5668163B746CB6532F899053BE79671A20C54BEC65D55
+Archivo web      : https://web.archive.org/web/20261204201200/https://www.sernapesca.cl/normativas/res-ex-n2712-modifica-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-exportadora-los-fiordos-limitada/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2725-2026
+Fecha del acto   : 
+Materia          : res ex n2725 informa pesqueria a subastar de conformidad con el articulo tercero transitorio de la ley n20657
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2725-informa-pesqueria-a-subastar-de-conformidad-con-el-articulo-tercero-transitorio-de-la-ley-n20657/
+lastmod del sitio: 2026-12-04T19:33:29+00:00
+Observado (Chile): 2026-12-04 17:12:18
+SHA-256 HTML     : D03FBC4579C02A23BB53AC16593F5819741C06C9C19922AF8CABFE18A22CA2B7
+SHA-256 PDF      : 822E639FCE6B8D545CD80A2DE2CF9080F5081AFE9B31DDAAB8B907638DE88986
+Archivo web      : https://web.archive.org/web/20261204201241/https://www.sernapesca.cl/normativas/res-ex-n2725-informa-pesqueria-a-subastar-de-conformidad-con-el-articulo-tercero-transitorio-de-la-ley-n20657/
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 84936129E6807C1F6D1A96FA413DDC4287120D6E0826AB5AD717E136042EB5D3

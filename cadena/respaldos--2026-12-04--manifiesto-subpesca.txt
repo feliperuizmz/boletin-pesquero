@@ -1,0 +1,34 @@
+﻿MANIFIESTO DE OBSERVACION - Subpesca (textos integros)
+Fecha de corrida (Chile): 2026-12-04 13:00:19
+Fuente: https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 5033C5F3D4DFAF767906C3D30227350755689D279A3BE5AB611DCD1159B45429
+Actos observados por primera vez: 3
+
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2875-2026
+Publicado en web   : 03-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-04 13:00:20
+Materia            : Res. Ex. N° 2875-2026 Autoriza a Antarctic Qrill Fisheries Chile SpA para Operar Nave en Áreas que Indica. (Publicado en Página Web 03-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131735_documento.pdf?ts=1796304557
+SHA-256 PDF        : C742CF1BCED6E7F0BAE49F46E626684A539A06DB10F36735DDF57192A524A796
+Archivo web        :    (fallo: HTTP 404; en cola de reintento)
+----------------------------------------
+Tipo/Numero        : Res. Ex. 2724-2026
+Publicado en web   : 03-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-04 13:02:57
+Materia            : Res. Ex. N° 2724-2026 Autoriza a Empresa de Desarrollo Pesquero de Chile S.A. para operar nave Unionsur, en área que señala, de conformidad con lo dispuesto en el artículo 12 transitorio de la Ley General de Pesca y Acuicultura, año 2027. (Publicado en Página Web 03-12-2026)(F.D.O. 03-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131742_documento.pdf?ts=1796391544
+SHA-256 PDF        : 76B9BB769A2AD7A83E5A5DD7C3EEE4F0AF506C516D9B5F5A6BAF1647408FD6D0
+Archivo web        :    (fallo: HTTP 503; en cola de reintento)
+----------------------------------------
+Tipo/Numero        : Dec. Ex. 
+Publicado en web   : 04-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-04 13:06:30
+Materia            : Dec. Ex. Folio DEXE202600230 Suspende Inicio de Veda Biológica de Raya Volantín y Raya Espinosa en Área y Periodo Que Indica. (Publicado en Página Web 04-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131748_documento.pdf?ts=1796395136
+SHA-256 PDF        : 01E3EDC3AF186D308F6D1446A19ACE261868EF612CCC7E8DBC592CF46E057EC8
+Archivo web        :    (fallo: HTTP 404; en cola de reintento)
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 671E1527A3BE2AF91E7DD2232C4D0D34B585FD07AB632D0344901063A65DE131
