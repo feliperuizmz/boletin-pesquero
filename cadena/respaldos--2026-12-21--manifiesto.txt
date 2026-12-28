@@ -1,0 +1,20 @@
+﻿MANIFIESTO DE OBSERVACION - Boletin juridico pesquero
+Fecha de corrida (Chile): 2026-12-21 17:00:10
+Fuente: sitemaps publicos de sernapesca.cl
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 9B270D68D9BAB8DCF3849F8C2605CA472DAD875B8207C7F403F83F94EF96778F
+Actos observados por primera vez: 1
+
+----------------------------------------
+Tipo/Numero      : Res. Ex. 3047-2026
+Fecha del acto   : 
+Materia          : res ex n3047 declara cesacion en el cargo de miembro del sector privado que indica en los comites de manejo pesqueros que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-n3047-declara-cesacion-en-el-cargo-de-miembro-del-sector-privado-que-indica-en-los-comites-de-manejo-pesqueros-que-indica/
+lastmod del sitio: 2026-12-21T15:50:50+00:00
+Observado (Chile): 2026-12-21 17:00:46
+SHA-256 HTML     : E25386F8963BF542C2BD36FF29CB8E2FA4F9C8A08B3E161CB6B1033B3EB5A188
+SHA-256 PDF      : 8D437DAE01DC369A09B11A288EBAB43D30769BA7757CC571B42B57A15FAFA3EB
+Archivo web      : https://web.archive.org/web/20261221200109/https://www.sernapesca.cl/normativas/res-ex-n3047-declara-cesacion-en-el-cargo-de-miembro-del-sector-privado-que-indica-en-los-comites-de-manejo-pesqueros-que-indica/
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): CD9318299FE4B68AB180CA0DDB59B0CB2FA78E4D6B7103513DB23D529AA64E86

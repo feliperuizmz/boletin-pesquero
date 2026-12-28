@@ -1,0 +1,34 @@
+﻿MANIFIESTO DE OBSERVACION - Subpesca (textos integros)
+Fecha de corrida (Chile): 2026-12-23 17:07:38
+Fuente: https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 2272DDBFA55CDD54F67C688F4A35166D5075C0593726962E6D580B5ECB0A2FEC
+Actos observados por primera vez: 3
+
+----------------------------------------
+Tipo/Numero        : Res. Ex. 3082-2026
+Publicado en web   : 23-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-23 17:07:41
+Materia            : Res. Ex. N° 3082-2026 Aplica Artículo 3° Inciso Final de la Ley General de Pesca y Acuicultura en la Provincia de Huasco, Región de Atacama. (Publicado en Página Web 23-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131944_documento.pdf?ts=1798027957
+SHA-256 PDF        : CB93B0D271D75390D153D879E11CA47F37BD15488080591A86949858E72ACC91
+Archivo web        : https://web.archive.org/web/20261223200744/https://www.subpesca.cl/portal/615/articles-131944_documento.pdf?ts=1798027957
+----------------------------------------
+Tipo/Numero        : Dec. Ex. 26-2026
+Publicado en web   : 23-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-23 17:07:58
+Materia            : Dec. Ex. N° 26-2026 Suspende Veda Biológica Para el Recurso Erizo Entre las Regiones de Arica y Parinacota y de Coquimbo. (Publicado en Página Web 23-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131945_documento.pdf?ts=1798028935
+SHA-256 PDF        : FCE50170265656B2E6779E04F016B417C1A19A809BF24F212859BC662842C284
+Archivo web        : https://web.archive.org/web/20261223200759/https://www.subpesca.cl/portal/615/articles-131945_documento.pdf?ts=1798028935
+----------------------------------------
+Tipo/Numero        : Dec. Ex. 27-2026
+Publicado en web   : 23-12-2026   (declarado por Subpesca)
+Observado (Chile)  : 2026-12-23 17:08:13
+Materia            : Dec. Ex. N° 27-2026 Suspende Veda Biológica Para el Recurso Pulpo del Norte Entre las Regiones de Arica y Parinacota y de Coquimbo en Período que Indica. (Publicado en Página Web 23-12-2026)
+URL                : https://www.subpesca.cl/portal/615/articles-131946_documento.pdf?ts=1798029009
+SHA-256 PDF        : EEAD660EF56BC14587C0B40482D3E5C22BB9C70F19123598F0773BEECFD4C25E
+Archivo web        : https://web.archive.org/web/20261223200814/https://www.subpesca.cl/portal/615/articles-131946_documento.pdf?ts=1798029009
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 88860D7A6B96B43B1E87CA43B3625C756F6F2E1E466F3E6616071806EB251223

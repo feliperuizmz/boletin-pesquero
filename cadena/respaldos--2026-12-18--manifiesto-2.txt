@@ -1,0 +1,110 @@
+﻿MANIFIESTO DE OBSERVACION - Boletin juridico pesquero
+Fecha de corrida (Chile): 2026-12-18 17:00:13
+Fuente: sitemaps publicos de sernapesca.cl
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 13D4BFADBE6F2F8DB5035384E942694AD6905B5E08BC4219ABF479F043B76914
+Actos observados por primera vez: 10
+
+----------------------------------------
+Tipo/Numero      : Decreto 202600235
+Fecha del acto   : 
+Materia          : dto ex n202600235 establece cuota global de captura de langostino colorado area valparaiso biobio ano 2027
+URL              : https://www.sernapesca.cl/normativas/dto-ex-n202600235-establece-cuota-global-de-captura-de-langostino-colorado-area-valparaiso-biobio-ano-2027/
+lastmod del sitio: 2026-12-18T17:38:27+00:00
+Observado (Chile): 2026-12-18 17:00:48
+SHA-256 HTML     : 689D09F72A570F2B26A7B9C764406392B5FBE8834F92504EA6F55A875A28FA2B
+SHA-256 PDF      : E4FD0BFB7425C7F17B1819D5037B80BD2B7AC4B53629A0FD9009DB3CF03AF655
+Archivo web      : https://web.archive.org/web/20261218200113/https://www.sernapesca.cl/normativas/dto-ex-n202600235-establece-cuota-global-de-captura-de-langostino-colorado-area-valparaiso-biobio-ano-2027/
+----------------------------------------
+Tipo/Numero      : Decreto 202600234
+Fecha del acto   : 
+Materia          : dto ex n202600234 establece cuotas globales de captura de la especie bacalao de profundidad ano 2027
+URL              : https://www.sernapesca.cl/normativas/dto-ex-n202600234-establece-cuotas-globales-de-captura-de-la-especie-bacalao-de-profundidad-ano-2027/
+lastmod del sitio: 2026-12-18T17:26:03+00:00
+Observado (Chile): 2026-12-18 17:01:35
+SHA-256 HTML     : CC50DEFC39A697E7AB9884991ED411BA3F24520CAB175E4B5D2C43C04C64A6F3
+SHA-256 PDF      : 8351AF372C5930AC1C9E7E53BD6B8EB451E8B2BE685940306D636ACE8A98634E
+Archivo web      : https://web.archive.org/web/20261218200231/https://www.sernapesca.cl/normativas/dto-ex-n202600234-establece-cuotas-globales-de-captura-de-la-especie-bacalao-de-profundidad-ano-2027/
+----------------------------------------
+Tipo/Numero      : Decreto 202600240
+Fecha del acto   : 
+Materia          : dto ex n202600240 establece cuota global de captura para sardina austral en el area de aguas interiores region de los lagos ano 2027
+URL              : https://www.sernapesca.cl/normativas/dto-ex-n202600240-establece-cuota-global-de-captura-para-sardina-austral-en-el-area-de-aguas-interiores-region-de-los-lagos-ano-2027/
+lastmod del sitio: 2026-12-18T17:23:56+00:00
+Observado (Chile): 2026-12-18 17:02:57
+SHA-256 HTML     : 6922B74DFEC0EF66ADDB1AE459C0D6063FC01841CE71DF46E7E8D5F972BE471F
+SHA-256 PDF      : C056B7C20B9CA603BE99C827896F5DCAABB1199A6800306475E2A29E69D0FFED
+Archivo web      : https://web.archive.org/web/20261218200324/https://www.sernapesca.cl/normativas/dto-ex-n202600240-establece-cuota-global-de-captura-para-sardina-austral-en-el-area-de-aguas-interiores-region-de-los-lagos-ano-2027/
+----------------------------------------
+Tipo/Numero      : Decreto 202600239
+Fecha del acto   : 
+Materia          : dto ex n202600239 establece cuota global de captura de langostino amarillo area valparaiso biobio ano 2027
+URL              : https://www.sernapesca.cl/normativas/dto-ex-n202600239-establece-cuota-global-de-captura-de-langostino-amarillo-area-valparaiso-biobio-ano-2027/
+lastmod del sitio: 2026-12-18T17:20:52+00:00
+Observado (Chile): 2026-12-18 17:03:46
+SHA-256 HTML     : 3C639AF544FF8F6EDF96A89C84E5F76B902B99E4DF3A6703FA480E1CBA2F0232
+SHA-256 PDF      : 725494283BE291E56989E69E6D0A1E319A356330E49CA263B5522661456501F8
+Archivo web      : https://web.archive.org/web/20261218200413/https://www.sernapesca.cl/normativas/dto-ex-n202600239-establece-cuota-global-de-captura-de-langostino-amarillo-area-valparaiso-biobio-ano-2027/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 3033-2026
+Fecha del acto   : 
+Materia          : res ex n3033 autorizo a mas recursos naturales s a para efectuar pesca de investigacion
+URL              : https://www.sernapesca.cl/normativas/res-ex-n3033-autorizo-a-mas-recursos-naturales-s-a-para-efectuar-pesca-de-investigacion/
+lastmod del sitio: 2026-12-18T17:18:44+00:00
+Observado (Chile): 2026-12-18 17:04:35
+SHA-256 HTML     : E7779FBF34EB73757130DE9FA56806138597C3317D9D911603B22B8DDD27D1EC
+SHA-256 PDF      : 9C28C1545EB5A1AB589271CFAE223A3AE5DBA352CADED569E08F96E9CE6B5AB5
+Archivo web      : https://web.archive.org/web/20261218200501/https://www.sernapesca.cl/normativas/res-ex-n3033-autorizo-a-mas-recursos-naturales-s-a-para-efectuar-pesca-de-investigacion/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-681
+Fecha del acto   : 
+Materia          : res ex ne 2026 681 autoriza a jose zamorano parraguez para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-681-autoriza-a-jose-zamorano-parraguez-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-18T16:55:42+00:00
+Observado (Chile): 2026-12-18 17:05:23
+SHA-256 HTML     : 6EDA36273C55C15F2B7BF9F703BD25DE1839F2B4F5502EBF7E89D784242C1C78
+SHA-256 PDF      : F8F07B926D9DCFAE047AD31F02FD92BD7ED79C2CCA0E6EA532F392CC9BA9ADAE
+Archivo web      :    (fallo: Anulada la solicitud: La conexión ha terminado de forma inesperada.; en cola de reintento)
+----------------------------------------
+Tipo/Numero      : Decreto 202600211
+Fecha del acto   : 
+Materia          : dto ex n202600211 nombra miembros de los comites cientificos tecnicos contemplados en la ley general de pesca y acuicultura y declara vacantes cupos que indica
+URL              : https://www.sernapesca.cl/normativas/dto-ex-n202600211-nombra-miembros-de-los-comites-cientificos-tecnicos-contemplados-en-la-ley-general-de-pesca-y-acuicultura-y-declara-vacantes-cupos-que-indica/
+lastmod del sitio: 2026-12-18T16:54:08+00:00
+Observado (Chile): 2026-12-18 17:07:30
+SHA-256 HTML     : D05544C8B5AEB9E99A1CF2A4064016D45F1FE23AEDA4929C8FE5266C94D40FD2
+SHA-256 PDF      : EA48A16346B64816DB912165EF7A3874BE9D59BAF9C54A3FA32C45C0C39A5D19
+Archivo web      : https://web.archive.org/web/20261218200810/https://www.sernapesca.cl/normativas/dto-ex-n202600211-nombra-miembros-de-los-comites-cientificos-tecnicos-contemplados-en-la-ley-general-de-pesca-y-acuicultura-y-declara-vacantes-cupos-que-indica/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2995-2026
+Fecha del acto   : 
+Materia          : res ex n2995 modifica la resolucion que fijo densidad de cultivo para las concesiones de acuicultura de titularidad de cultivos yadran s a
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2995-modifica-la-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-cultivos-yadran-s-a/
+lastmod del sitio: 2026-12-18T16:51:58+00:00
+Observado (Chile): 2026-12-18 17:08:52
+SHA-256 HTML     : 10B35889B6630F65220ADB464F0F344D747FD253C334E63F82C9AC451434C736
+SHA-256 PDF      : 4E3E9365E72615D9B307CC378E4E60883BAC80AEA1F155922B4AAFF1885B4C72
+Archivo web      : https://web.archive.org/web/20261218200915/https://www.sernapesca.cl/normativas/res-ex-n2995-modifica-la-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-cultivos-yadran-s-a/
+----------------------------------------
+Tipo/Numero      : Res. Ex. 2994-2026
+Fecha del acto   : 
+Materia          : res ex n2994 modifica la resolucion que fijo densidad de cultivo para las concesiones de acuicultura de titularidad de granja marina tornagaleones s a
+URL              : https://www.sernapesca.cl/normativas/res-ex-n2994-modifica-la-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-granja-marina-tornagaleones-s-a/
+lastmod del sitio: 2026-12-18T16:50:27+00:00
+Observado (Chile): 2026-12-18 17:09:37
+SHA-256 HTML     : 17D62758B4006D51FEF84215017D967ACEE9EBB5D5D1DE2E74345AAFCC2DE604
+SHA-256 PDF      : 7B0E558D89104FBBC34AB2F8C5E5B51FF5F077833B9FD3B424A2D1A4E36F1EE3
+Archivo web      : https://web.archive.org/web/20261218201000/https://www.sernapesca.cl/normativas/res-ex-n2994-modifica-la-resolucion-que-fijo-densidad-de-cultivo-para-las-concesiones-de-acuicultura-de-titularidad-de-granja-marina-tornagaleones-s-a/
+----------------------------------------
+Tipo/Numero      : Res. Ex. electronica E-2026-680
+Fecha del acto   : 
+Materia          : res ex ne 2026 680 autoriza a fundacion rewilding chile para realizar pesca de investigacion que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-ne-2026-680-autoriza-a-fundacion-rewilding-chile-para-realizar-pesca-de-investigacion-que-indica/
+lastmod del sitio: 2026-12-18T16:48:27+00:00
+Observado (Chile): 2026-12-18 17:10:22
+SHA-256 HTML     : 32260F795124B69EC9852B1BBF371A6B958BD3E984BEF008EE2C32C3B16D4858
+SHA-256 PDF      : 59E711C227BD7D4CA3669A3B51181EACEC3AE112979C261C2B169BDAFE225C17
+Archivo web      : https://web.archive.org/web/20261218201048/https://www.sernapesca.cl/normativas/res-ex-ne-2026-680-autoriza-a-fundacion-rewilding-chile-para-realizar-pesca-de-investigacion-que-indica/
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 28AEDFEE4CE6D86272987062EFEB5273257E8356EA03F3EB1EAB66BE5F20B845

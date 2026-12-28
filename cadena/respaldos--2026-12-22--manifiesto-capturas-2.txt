@@ -1,0 +1,157 @@
+﻿MANIFIESTO DE OBSERVACION - Boletin juridico pesquero
+Fecha de corrida (Chile): 2026-12-22 17:06:21
+Fuente: capturas de las paginas que declaran o sostienen las fechas de publicacion (Subpesca, Sernapesca)
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: 9E15E8D1B588FAC5A7F047E0B8F13DED1A89B1C1A38F00CAE8C81414A285B3B8
+Piezas capturadas: 16
+
+----------------------------------------
+Tipo             : lista-subpesca
+URL              : https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+Capturado (Chile): 2026-12-22 17:06:21
+Fecha servidor   : Tue, 22 Dec 2026 20:06:20 GMT
+Last-Modified    : 
+SHA-256 contenido: 29AC44122A00142C714145F6DA869E35FC35A5D2F3EB9B2C1E504875DACCF9DF  respaldos/2026-12-22/capturas/170621/subpesca.cl-portal-normativa-decretos-y-resoluciones-a-texto-integro.html
+SHA-256 cabeceras: F4806DB38729622B9FAA90AA43C2387CF62464E818C133529CD334F480D5EE3E  respaldos/2026-12-22/capturas/170621/subpesca.cl-portal-normativa-decretos-y-resoluciones-a-texto-integro-cabeceras.txt
+SHA-256 pdf      : F05A760323264727C6D59754888F3AE350930B41F5EC78E922A47E61CD723E11  respaldos/2026-12-22/capturas/170621/subpesca.cl-portal-normativa-decretos-y-resoluciones-a-texto-integro.pdf
+SHA-256 png      : 5595EDD975C4A14B31375005653BEB5E98B7A96994389071EE8C6CDFD5A95853  respaldos/2026-12-22/capturas/170621/subpesca.cl-portal-normativa-decretos-y-resoluciones-a-texto-integro.png
+SHA-256 pdfTodasLasPestanas: 36A61D3632FEE607A051D899E6C3DC3AB25AAB4E89B0898E74141696E2382733  respaldos/2026-12-22/capturas/170621/subpesca.cl-portal-normativa-decretos-y-resoluciones-a-texto-integro-todas-las-pestanas-derivada.pdf
+Archivo web      : https://web.archive.org/web/20261222113248/https://www.subpesca.cl/portal/normativa/Decretos-y-Resoluciones-a-Texto-integro/
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/sitemap_index.xml
+Capturado (Chile): 2026-12-22 17:07:06
+Fecha servidor   : Tue, 22 Dec 2026 20:07:06 GMT
+Last-Modified    : 
+SHA-256 contenido: D574176A102089C4B9D35E60D5FB03244FB5C10410DD226B8C319497B6E8F470  respaldos/2026-12-22/capturas/170621/sernapesca.cl-sitemap_index.xml.xml
+SHA-256 cabeceras: D6D4EEEA1D8EF9958D0D37B22CC1102F5F696EF4D416AFA9DE8F117608A85AEC  respaldos/2026-12-22/capturas/170621/sernapesca.cl-sitemap_index.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap.xml
+Capturado (Chile): 2026-12-22 17:07:07
+Fecha servidor   : Tue, 22 Dec 2026 20:07:08 GMT
+Last-Modified    : 
+SHA-256 contenido: B5B7D07BCDE3969AFE4A9825CECDDB679D9DFFFA42F5F36DD3AE644D9E771764  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap.xml.xml
+SHA-256 cabeceras: 59B77276921E14CF92E91944E2CEEF7CC237C780682C7B74BAA7FA8ED8DCF21B  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap2.xml
+Capturado (Chile): 2026-12-22 17:07:09
+Fecha servidor   : Tue, 22 Dec 2026 20:07:09 GMT
+Last-Modified    : 
+SHA-256 contenido: CC08DD6A06D1F0142E73FBDC92DEFAC9341415E0047269D3329DD43E004CFF97  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap2.xml.xml
+SHA-256 cabeceras: B55A408D94B833D44773DA66837DFB634826BA39AEBC6DCD136015C96AB76714  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap2.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap3.xml
+Capturado (Chile): 2026-12-22 17:07:10
+Fecha servidor   : Tue, 22 Dec 2026 20:07:10 GMT
+Last-Modified    : 
+SHA-256 contenido: B42A0F73ACD9500E7647744D162E98B64F8E79ECAC7074A0BD98B286CB69AD51  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap3.xml.xml
+SHA-256 cabeceras: 4A35F648F181D92091E677BCC29066DF366B8C4029140E451AA5B451D9D34CB9  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap3.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap4.xml
+Capturado (Chile): 2026-12-22 17:07:11
+Fecha servidor   : Tue, 22 Dec 2026 20:07:11 GMT
+Last-Modified    : 
+SHA-256 contenido: 32A5063A204A350098AA843090B7059D4B9925112D1C2020C30B789CCA034DF1  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap4.xml.xml
+SHA-256 cabeceras: 62824A47505324D4D0DF6CF06AEDCFC760262E3D3F4CB8827733A9F8757D6404  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap4.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap5.xml
+Capturado (Chile): 2026-12-22 17:07:12
+Fecha servidor   : Tue, 22 Dec 2026 20:07:12 GMT
+Last-Modified    : 
+SHA-256 contenido: CE34ACA4779B93E8947F04A1D743A9714AC79DD91E49262DC005744E6DBAC2D3  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap5.xml.xml
+SHA-256 cabeceras: 9B2F2C6C8957618532ED08FFE6D5F88D50E07F172CB9ED97A4714F62C7B760DA  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap5.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap6.xml
+Capturado (Chile): 2026-12-22 17:07:13
+Fecha servidor   : Tue, 22 Dec 2026 20:07:13 GMT
+Last-Modified    : 
+SHA-256 contenido: 55CE136662CC5624CC2DE526CB4C46221E0772A19178A69E57D3E06956607ABD  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap6.xml.xml
+SHA-256 cabeceras: F5F931D5523FD77AE8692132386A5534FA1528D9477C7CF69318F7EB1B20EAE6  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap6.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap7.xml
+Capturado (Chile): 2026-12-22 17:07:14
+Fecha servidor   : Tue, 22 Dec 2026 20:07:14 GMT
+Last-Modified    : 
+SHA-256 contenido: 6F32CC2C01E581A88BFE0069B1401BED40D9FC6FD9E24F4CB8EC96236754AFB5  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap7.xml.xml
+SHA-256 cabeceras: D18F41AFB38342C160351BC4762EFA2B3A5ABE692FBFC1E00DF58CEF52F14BA4  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap7.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap8.xml
+Capturado (Chile): 2026-12-22 17:07:15
+Fecha servidor   : Tue, 22 Dec 2026 20:07:15 GMT
+Last-Modified    : 
+SHA-256 contenido: FA404AB9EC2F9EC28F81F8379F07F613BA38FE15AA8AD79AB613B6D7940C649D  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap8.xml.xml
+SHA-256 cabeceras: 75B4465D1A7AB08E5289518998E8ED60FBDDDEABEFE00B7242AD29CF1FF11B23  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap8.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap9.xml
+Capturado (Chile): 2026-12-22 17:07:16
+Fecha servidor   : Tue, 22 Dec 2026 20:07:16 GMT
+Last-Modified    : 
+SHA-256 contenido: DD85F19236DD0C264F6DCC1CFAC0C01700A53DA8DD9C79A11A36DBF4C8BBAA6B  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap9.xml.xml
+SHA-256 cabeceras: FDE16BAD9170DC372BD7F30D4079F42D0838D4FAD760A5905C8E05E30CBAB135  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap9.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap10.xml
+Capturado (Chile): 2026-12-22 17:07:17
+Fecha servidor   : Tue, 22 Dec 2026 20:07:17 GMT
+Last-Modified    : 
+SHA-256 contenido: E68440ED79159C05FAC36F4BA8279A7764F5FBDD3E2D2D0852370D27B0D7B185  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap10.xml.xml
+SHA-256 cabeceras: 80CE8B96DBE6EF79E8A86514A818B0CA1C1D3E53A8BF82C1C2EC97B4C60970FE  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap10.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap11.xml
+Capturado (Chile): 2026-12-22 17:07:18
+Fecha servidor   : Tue, 22 Dec 2026 20:07:18 GMT
+Last-Modified    : 
+SHA-256 contenido: B2E8F79447844321FC77E4DF7D5C7C26CF03C0FC8E8E80523325478EC407EC01  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap11.xml.xml
+SHA-256 cabeceras: C343CD238C39AB7C1246A34C4CC678ED695E92038BD420CCA0725BCC5028F53D  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap11.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap12.xml
+Capturado (Chile): 2026-12-22 17:07:20
+Fecha servidor   : Tue, 22 Dec 2026 20:07:20 GMT
+Last-Modified    : 
+SHA-256 contenido: 737902671D45D2994FB332899EE47A0AD851F2625753B2DBBA283979A641E2D7  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap12.xml.xml
+SHA-256 cabeceras: 505CE7FC4D39DC8B9D01C0CE1830923CA1021FFF2178C4856129C8D0287C981C  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap12.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap13.xml
+Capturado (Chile): 2026-12-22 17:07:21
+Fecha servidor   : Tue, 22 Dec 2026 20:07:21 GMT
+Last-Modified    : 
+SHA-256 contenido: 93062824349A61DC4B2BC900778175E58428CCB57D80C379619C447221066261  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap13.xml.xml
+SHA-256 cabeceras: DA027D67CD7A1A2A387EBBC4C23D618276EC74CD10287E1E6B4ECD47ED31094D  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap13.xml-cabeceras.txt
+Archivo web      : 
+----------------------------------------
+Tipo             : sitemap-sernapesca
+URL              : https://www.sernapesca.cl/normativa-sitemap14.xml
+Capturado (Chile): 2026-12-22 17:07:22
+Fecha servidor   : Tue, 22 Dec 2026 20:07:22 GMT
+Last-Modified    : 
+SHA-256 contenido: 2F45F473036925E73B53A2883B2604CDCDFBD4A4047850B879821103E5A31F57  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap14.xml.xml
+SHA-256 cabeceras: 7963AFF58B91D807E30A22E56DEB987F445CB7244F7DDD6DDDDE22144099FEE2  respaldos/2026-12-22/capturas/170621/sernapesca.cl-normativa-sitemap14.xml-cabeceras.txt
+Archivo web      : 
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 045CBB935344C647C5C36DA1FED84B436983EABA57E14BFB454A510BB38BAE6D

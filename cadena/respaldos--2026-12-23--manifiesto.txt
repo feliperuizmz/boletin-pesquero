@@ -1,0 +1,40 @@
+﻿MANIFIESTO DE OBSERVACION - Boletin juridico pesquero
+Fecha de corrida (Chile): 2026-12-23 17:01:23
+Fuente: sitemaps publicos de sernapesca.cl
+Fundamento: articulo 174 de la Ley General de Pesca y Acuicultura
+Hash del manifiesto anterior: CBF34EA70006B7A5195001ED8282013DCF292A5B478547F9A343580507928DE4
+Actos observados por primera vez: 3
+
+----------------------------------------
+Tipo/Numero      : Res. Ex. 3066-2026
+Fecha del acto   : 
+Materia          : res ex n3066 suspende transitoriamente la inscripcion en el registro pesquero artesanal en la pesqueria del recurso raya espinosa en regiones y periodo que indica
+URL              : https://www.sernapesca.cl/normativas/res-ex-n3066-suspende-transitoriamente-la-inscripcion-en-el-registro-pesquero-artesanal-en-la-pesqueria-del-recurso-raya-espinosa-en-regiones-y-periodo-que-indica/
+lastmod del sitio: 2026-12-23T15:34:12+00:00
+Observado (Chile): 2026-12-23 17:02:38
+SHA-256 HTML     : 0C042730FE3757AC5D4FF2015A374780D11A54AC192ED627A358605CB98833DD
+SHA-256 PDF      : E918CD5EEB7AE4A761C49073B2AEA085BD0EC4046EF22461B5471F282D9AF044
+Archivo web      : https://web.archive.org/web/20261223200447/https://www.sernapesca.cl/normativas/res-ex-n3066-suspende-transitoriamente-la-inscripcion-en-el-registro-pesquero-artesanal-en-la-pesqueria-del-recurso-raya-espinosa-en-regiones-y-periodo-que-indica/
+----------------------------------------
+Tipo/Numero      : Decreto 
+Fecha del acto   : 
+Materia          : dto ex n27 suspende veda biologica para el recurso pulpo del norte entre las regiones de arica y parinacota y coquimbo en periodo que indica
+URL              : https://www.sernapesca.cl/normativas/dto-ex-n27-suspende-veda-biologica-para-el-recurso-pulpo-del-norte-entre-las-regiones-de-arica-y-parinacota-y-coquimbo-en-periodo-que-indica/
+lastmod del sitio: 2026-12-23T13:14:50+00:00
+Observado (Chile): 2026-12-23 17:05:16
+SHA-256 HTML     : EB96BBA22596543386A332F03E588682D9457EFF4015E281D770EBD915A273AB
+SHA-256 PDF      : 687B571A556764F66B56422C93C363E4B3EA00D5D0247C0432C55F4C3AB7FA64
+Archivo web      : https://web.archive.org/web/20261223200557/https://www.sernapesca.cl/normativas/dto-ex-n27-suspende-veda-biologica-para-el-recurso-pulpo-del-norte-entre-las-regiones-de-arica-y-parinacota-y-coquimbo-en-periodo-que-indica/
+----------------------------------------
+Tipo/Numero      : Decreto 
+Fecha del acto   : 
+Materia          : dto ex n26 suspende veda biologica para el recurso erizo entre las regiones de arica y parinacota y de coquimbo
+URL              : https://www.sernapesca.cl/normativas/dto-ex-n26-suspende-veda-biologica-para-el-recurso-erizo-entre-las-regiones-de-arica-y-parinacota-y-de-coquimbo/
+lastmod del sitio: 2026-12-23T13:13:12+00:00
+Observado (Chile): 2026-12-23 17:06:27
+SHA-256 HTML     : 7C1E2D3396FE4DF165932D0DBB888B0F046773D380CF61DABD56837BBF6F9A17
+SHA-256 PDF      : 186D409F787E9EBEC92C42CC3C08E0F467C3ECA7620CF1BF929EC994BA763347
+Archivo web      : https://web.archive.org/web/20261223200701/https://www.sernapesca.cl/normativas/dto-ex-n26-suspende-veda-biologica-para-el-recurso-erizo-entre-las-regiones-de-arica-y-parinacota-y-de-coquimbo/
+
+----------------------------------------
+SHA-256 de este manifiesto (sin esta linea): 2272DDBFA55CDD54F67C688F4A35166D5075C0593726962E6D580B5ECB0A2FEC
